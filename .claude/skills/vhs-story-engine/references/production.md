@@ -1,0 +1,48 @@
+# Pipeline de produção
+
+## 1. Briefing
+Defina projeto, protagonista, objetivo, conflito, recompensa, mistério seguinte e formato. Separe regra permanente de informação daquele universo. Um episódio começa com uma situação compreensível para quem não viu o anterior.
+
+## 2. Pré-produção
+- Inspecione os assets reais e seus drivers/rigs. Use nomes e versões verdadeiros.
+- Esboce os takes: entrada → ação → reação/revelação → saída. Dê tempo de leitura ao plano mais importante.
+- Faça um mapa curto de cenas e rotas físicas; não construa o que a câmera não verá.
+- Planeje duração pela história, não por uma fórmula fixa.
+- Escolha quais receitas usar. Não force selfie, horário, terror ou glitch quando a história pede outra coisa.
+
+## 3. Continuidade e câmera
+Em cada junção, conserve o estado aplicável: posição espacial, sentido de movimento, velocidade, pose, mão, direção do olhar, orientação e distância da câmera, objetos, entidades, luz, horário e som. Um salto de tempo precisa ser compreensível.
+- Selfie para POV: vire o bastão fisicamente, deixe a rotação ganhar/perder velocidade, devolva a câmera à posição crível. Use corte motivado se necessário.
+- Match on action: comece a ação em um take e conclua no outro; não repita a ação.
+- Corte por direção do olhar: reação precede a revelação.
+- J/L cuts: teste adiantar o áudio seguinte ou preservar o anterior para conectar imagens.
+- Tripé: abertura, posicionamento, estabilidade e recuperação coerentes. Não mostre a própria câmera como se fosse filmada por ela.
+- Não use textura VHS para esconder erros.
+- Salve o estado do último take no projeto da história, com referência ao vídeo final.
+
+## 4. Atuação e fotografia
+A emoção deve preceder a fala: olhos → cabeça → corpo → gesto/voz. Ação sem fala também conta. Ajuste a intensidade à cena.
+- Em selfie, mantenha rosto legível e espaço para o elemento narrativo; não deixe chapéu ou mão bloquear a descoberta.
+- A câmera tem peso. Evite rotação mecânica, aceleração abrupta, tremor excessivo e enquadramento que não pode vir do equipamento.
+- Preserve silhueta, materiais e acessórios do personagem conforme sua ficha. Não substitua o avatar por uma figura genérica.
+- Noite: permita leitura no celular, use contraste e luz local sem apagar a geometria. Amanhecer: evolução coerente ou elipse deliberada.
+- Use elementos de primeiro plano e profundidade para transmitir escala/deslocamento.
+
+## 5. Animatic e finalização
+Faça uma montagem simples de todos os takes. Revise o roteiro e o mapa espacial antes do render caro. Só depois finalize materiais, VFX, edição, som, legendas e render.
+- Use legendas apenas quando úteis. Não sobreponha rosto ou revelação.
+- A estética VHS precisa ser coerente, mas não obliterar a imagem.
+- Em gameplay dramatizado, diferencie claramente animação narrativa de mecânica real.
+
+## 6. Gate final
+Confira o vídeo em tamanho de celular, e inspecione os frames antes/depois de cada corte. Pergunte:
+- O gancho é compreensível? A história entrega algo?
+- O personagem mantém a identidade, reage de modo apropriado e age com objetivo?
+- A câmera tem uma origem física? Cada movimento faz sentido?
+- Existe ação duplicada, teleportação, clipping ou mudança de direção incoerente?
+- A fotografia destaca a informação importante?
+- O som, a voz e as legendas estão sincronizados? Se não houver acesso ao áudio, registre a limitação.
+- O final do episódio fornece material claro para a continuação?
+- Os recursos de produção e suas versões estão preservados no local correto?
+
+Se houver problema, corrija a parte afetada; não regenere o vídeo inteiro por padrão.
