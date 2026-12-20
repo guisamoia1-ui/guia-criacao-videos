@@ -11,7 +11,7 @@ if (-not $SemSincronizar) {
   git -C $Guia pull --ff-only
   if ($LASTEXITCODE -ne 0) { Write-Host "O guia não pôde ser atualizado (sem rede ou alteração local). Resolva antes, ou use -SemSincronizar conscientemente."; exit 1 }
 }
-& (Join-Path $PSScriptRoot 'instalar.ps1') | Out-Null   # renova o CLAUDE.md gerado e cria o que faltar
+& (Join-Path $PSScriptRoot 'instalar.ps1') *> $null   # renova o CLAUDE.md gerado e cria o que faltar
 
 $Pasta = Join-Path $Raiz "producoes\$Producao"
 if (-not (Test-Path $Pasta)) {

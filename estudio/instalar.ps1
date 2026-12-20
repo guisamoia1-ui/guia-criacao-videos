@@ -15,9 +15,14 @@ if (-not (Test-Path (Join-Path $Bib 'REGISTRO.md'))) {
 }
 
 # Skills do guia visíveis em qualquer produção (busca na pasta-mãe). Junção não exige administrador.
-$Skills = Join-Path $Raiz '.claude\skills'
-if (-not (Test-Path $Skills)) { New-Item -ItemType Junction -Path $Skills -Target (Join-Path $Guia '.claude\skills') | Out-Null; Write-Host "Ligação criada: .claude\skills -> $NomeGuia\.claude\skills" }
-else { Write-Host ".claude\skills já existe; mantido." }
+$Skills = Join-Path (Join-Path $Raiz '.claude') 'skills'
+$Alvo = Join-Path (Join-Path $Guia '.claude') 'skills'
+if (-not (Test-Path $Skills)) {
+  $Tipo = if ($IsWindows -eq $false) { 'SymbolicLink' } else { 'Junction' }   # PowerShell 5.1 não define $IsWindows
+  New-Item -ItemType $Tipo -Path $Skills -Target $Alvo | Out-Null
+  if (-not (Test-Path (Join-Path $Skills 'vhs-story-engine\SKILL.md'))) { throw "A ligação .claude\skills não ficou acessível. Crie à mão: mklink /J `"$Skills`" `"$Alvo`"" }
+  Write-Host "Ligação criada: .claude\skills -> $NomeGuia\.claude\skills"
+} else { Write-Host ".claude\skills já existe; mantido." }
 
 # CLAUDE.md do estúdio = cópia gerada de estudio\CLAUDE-estudio.md (import externo exigiria aprovação a cada sessão).
 $Marca = '<!-- gerado por guia-criacao-videos/estudio; edite lá -->'
