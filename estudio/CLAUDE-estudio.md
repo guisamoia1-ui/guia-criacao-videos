@@ -1,6 +1,6 @@
 # VHS STUDIO — regras de toda sessão de produção
 
-Carregado por `VHS-STUDIO/CLAUDE.md`. Vale para qualquer pasta dentro de `VHS-STUDIO/producoes/`.
+Copiado para `VHS-STUDIO/CLAUDE.md` pelo instalador e pelo lançador; edite aqui, nunca a cópia. Vale para qualquer pasta dentro de `VHS-STUDIO/producoes/`.
 
 1. **Antes de produzir:** rode `git -C ../../guia-criacao-videos pull --ff-only` (ou use `produzir`). Se falhar ou houver alteração local no guia, avise e não continue com uma cópia desatualizada.
 2. **Sistema compartilhado, história independente.** Técnicas vêm da skill `vhs-story-engine`. Universo, personagens, roteiros, episódios e continuidade vivem só em `PRODUCAO.md` e `episodios/` desta produção. Nunca escreva dados da história no guia.

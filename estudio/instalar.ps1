@@ -19,9 +19,12 @@ $Skills = Join-Path $Raiz '.claude\skills'
 if (-not (Test-Path $Skills)) { New-Item -ItemType Junction -Path $Skills -Target (Join-Path $Guia '.claude\skills') | Out-Null; Write-Host "Ligação criada: .claude\skills -> $NomeGuia\.claude\skills" }
 else { Write-Host ".claude\skills já existe; mantido." }
 
+# CLAUDE.md do estúdio = cópia gerada de estudio\CLAUDE-estudio.md (import externo exigiria aprovação a cada sessão).
+$Marca = '<!-- gerado por guia-criacao-videos/estudio; edite lá -->'
 $Claude = Join-Path $Raiz 'CLAUDE.md'
-if (-not (Test-Path $Claude)) { Set-Content -Encoding utf8 $Claude "# VHS STUDIO`n`n@$NomeGuia/estudio/CLAUDE-estudio.md`n"; Write-Host "CLAUDE.md do estúdio criado." }
-else { Write-Host "CLAUDE.md já existe; mantido." }
+if (-not (Test-Path $Claude) -or ((Get-Content -Encoding utf8 -TotalCount 1 $Claude) -eq $Marca)) {
+  Set-Content -Encoding utf8 $Claude ($Marca + "`n" + (Get-Content -Raw -Encoding utf8 (Join-Path $PSScriptRoot 'CLAUDE-estudio.md'))); Write-Host "CLAUDE.md do estúdio atualizado."
+} else { Write-Host "CLAUDE.md próprio já existe; mantido." }
 
 $Lanc = Join-Path $Raiz 'produzir.ps1'
 if (-not (Test-Path $Lanc)) { Set-Content -Encoding utf8 $Lanc "& `"`$PSScriptRoot\$NomeGuia\estudio\produzir.ps1`" @args`n" }

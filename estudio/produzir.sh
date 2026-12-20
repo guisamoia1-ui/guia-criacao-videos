@@ -10,6 +10,7 @@ if [ "${2:-}" != "--sem-sincronizar" ]; then
   echo "Sincronizando o guia com o GitHub..."
   git -C "$GUIA" pull --ff-only || { echo "O guia não pôde ser atualizado. Resolva antes, ou use --sem-sincronizar conscientemente."; exit 1; }
 fi
+bash "$EST/instalar.sh" > /dev/null   # renova o CLAUDE.md gerado e cria o que faltar, sem sobrescrever nada próprio
 PASTA="$RAIZ/producoes/$PROD"
 if [ ! -d "$PASTA" ]; then
   cp -R "$EST/modelo-producao" "$PASTA"

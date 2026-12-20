@@ -14,7 +14,7 @@ Versão inicial 0.1.0. Biblioteca de conhecimento para animações narrativas em
    ├── producoes/<NOME>/      ← uma pasta por produção (ficha, episódios, ponteiros de assets)
    ├── biblioteca-assets/     ← cópias autorizadas e reutilizáveis (fora do Git do guia)
    ├── .claude/skills         ← ligação para guia-criacao-videos/.claude/skills (criada pelo instalador)
-   ├── CLAUDE.md              ← importa estudio/CLAUDE-estudio.md
+   ├── CLAUDE.md              ← cópia gerada de estudio/CLAUDE-estudio.md
    └── produzir(.ps1)         ← lançador
    ```
    ```bash
