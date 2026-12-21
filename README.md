@@ -1,12 +1,12 @@
 # Guia de Criação de Vídeos — VHS Story Engine
 
-Versão inicial 0.1.0. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
+Versão 0.2.0. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
 
 **Este repositório é um guia, não um projeto de filme.** Não contém os modelos, os renders, os scripts originais do piloto ou uma implementação técnica já comprovada. As receitas iniciais têm evidência visual em prévias do PLUNGE; falta extrair do ambiente do Claude as implementações e testar sua portabilidade.
 
 ## Começar
 
-1. Repositório GitHub **privado** `guia-criacao-videos` com todos os arquivos deste pacote (inclusive a pasta oculta `.claude`) na raiz.
+1. Repositório GitHub `guia-criacao-videos` com todos os arquivos deste pacote (inclusive a pasta oculta `.claude`) na raiz. Não coloque material privado neste guia compartilhado; mantenha-o em repositório/armazenamento privado apropriado.
 2. Em cada máquina que produz vídeos, monte o estúdio (fora da pasta do jogo):
    ```text
    VHS-STUDIO/
@@ -34,11 +34,12 @@ Documentação: https://code.claude.com/docs/en/skills e https://code.claude.com
 | --- | --- |
 | CLAUDE.md | Instruções breves para trabalhar neste repositório |
 | .claude/skills/vhs-story-engine/SKILL.md | Ponto de entrada da produção |
+| references/story-development.md | Direção criativa: premissa original, arco, cenas, protagonista e diálogos para dublagem |
 | references/production.md | Planejamento, execução, continuidade, QA |
 | references/visual-recipes.md | Receitas visuais candidatas e como aceitá-las |
 | references/knowledge-policy.md | Critérios de admissão e revisão |
 | references/pilot-evidence.md | Evidências iniciais do PLUNGE; não carregar por padrão |
-| templates/episode.md | Briefing compacto e estado de continuidade |
+| templates/episode.md | Briefing, roteiro de cenas completas, falas para dublagem, takes e continuidade |
 | templates/technique.md | Ficha de uma técnica reproduzível |
 | templates/audit-prompt.md | Prompt para extrair do Claude a implementação real |
 | CHANGELOG.md | Evolução das regras, sem histórico de chats |
@@ -54,7 +55,16 @@ Os caminhos references/ e templates/ desta tabela são relativos à pasta da ski
 - Atualize apenas a seção necessária em visual-recipes.md ou crie uma referência especializada quando houver volume real; não duplique regras. Faça um commit pequeno e descritivo.
 - A cada 5–10 episódios, elimine redundâncias e receitas obsoletas. Use Git para histórico, não cópias integrais de versões anteriores.
 
-### Comando para um novo roteiro
+### Comando para desenvolver um novo roteiro
+
+```text
+/vhs-story-engine
+Consulte references/story-development.md. Desenvolva esta ideia em um filme original VHS/VLOG com gancho imediato, mundo marcante, explorador ativo e história completa. Entregue normalmente 3–4 cenas, falas naturais prontas para ElevenLabs e conclusão; não renderize ainda.
+Ideia/referência: [texto]
+Idioma e tom: [se definidos]
+```
+
+### Comando para produzir um roteiro aprovado
 
 ```text
 /vhs-story-engine

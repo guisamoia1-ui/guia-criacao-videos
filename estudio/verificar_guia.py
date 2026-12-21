@@ -9,7 +9,7 @@ erros, avisos = [], []
 
 obrigatorios = ["CLAUDE.md", "README.md", "CHANGELOG.md", ".gitignore",
                 ".claude/skills/vhs-story-engine/SKILL.md",
-                *[f".claude/skills/vhs-story-engine/references/{n}.md" for n in ("production", "visual-recipes", "knowledge-policy", "pilot-evidence")],
+                *[f".claude/skills/vhs-story-engine/references/{n}.md" for n in ("production", "visual-recipes", "knowledge-policy", "pilot-evidence", "story-development")],
                 *[f".claude/skills/vhs-story-engine/templates/{n}.md" for n in ("episode", "technique", "audit-prompt")],
                 "estudio/CLAUDE-estudio.md", "estudio/modelo-producao/PRODUCAO.md", "estudio/modelo-producao/ASSETS.md"]
 for r in obrigatorios:

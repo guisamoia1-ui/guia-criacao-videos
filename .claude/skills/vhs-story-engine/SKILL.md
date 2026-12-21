@@ -6,19 +6,20 @@ description: Planeja, produz e revisa histórias cinematográficas originais em 
 
 ## Entrada
 
-Receba ideia, roteiro, referência visual ou episódio anterior. Se faltar roteiro, transforme a ideia em uma história original; preserve a identidade dos assets próprios e respeite permissões. Identifique objetivo, conflito, revelação, recompensa e final. Em continuação, recupere o último estado canônico, não apenas um resumo.
+Receba ideia, roteiro, referência visual ou episódio anterior. Se faltar roteiro, transforme a ideia em uma história original; preserve a identidade dos assets próprios e respeite permissões. Identifique objetivo, conflito, revelação, recompensa e final. Em continuação, recupere o último estado canônico, não apenas um resumo. Diferencie pedido de desenvolvimento de roteiro (texto) de pedido de produção (animação/render).
 
 ## Carregamento seletivo
 
-- Produção de episódio: leia [production.md](references/production.md) e as seções relevantes de [visual-recipes.md](references/visual-recipes.md). Consulte [episode.md](templates/episode.md) para a ficha de continuidade.
+- Criação/revisão de roteiro: leia [story-development.md](references/story-development.md) e [episode.md](templates/episode.md). Entregue a história completa no chat; não avance para animação/render se o pedido for só de roteiro.
+- Produção de episódio: leia [story-development.md](references/story-development.md), [production.md](references/production.md) e as seções relevantes de [visual-recipes.md](references/visual-recipes.md). Consulte [episode.md](templates/episode.md) para a ficha de continuidade.
 - Revisão e captura de aprendizado: leia [knowledge-policy.md](references/knowledge-policy.md), [technique.md](templates/technique.md) e, quando relevante, [pilot-evidence.md](references/pilot-evidence.md). Use [audit-prompt.md](templates/audit-prompt.md) para extrair detalhes técnicos do projeto.
 - Não carregue logs, episódios antigos e referências irrelevantes. Não importe arquivos de forma recursiva.
 
 ## Regras não negociáveis
 
-1. O ator é protagonista da sua gravação. A câmera tem origem física: selfie, POV, tripé ou outra perspectiva explicada na narrativa.
+1. O explorador é divertido, curioso, expressivo e ativo: age, interage e tem personalidade, dando ao mundo a mesma importância que ao personagem. A câmera tem origem física: selfie, POV, tripé ou outra perspectiva explicada na narrativa.
 2. Primeiro ele percebe, depois reage, movimenta a câmera, revela e age. Ajuste emoção e ritmo ao gênero.
-3. Cada episódio tem uma recompensa própria e um gancho coerente, não só uma interrupção.
+3. Cada filme tem gancho imediato, começo, desenvolvimento, conclusão e recompensa própria; prepare viradas e deixe pista adicional somente quando fizer sentido. Use normalmente 3–4 cenas narrativas, sem transformar isso em limite obrigatório. Falas curtas, naturais, identificadas por personagem e prontas para futura dublagem no ElevenLabs.
 4. Planeje as transições e a continuidade antes da renderização; verifique pose, olhar, direção, objeto carregado, hora, câmera, ambiente e áudio.
 5. Não apresente uma dramatização como gameplay literal, nem invente funcionalidades de um jogo existente. Use assets autorizados.
 6. Comece reutilizando sistemas, rigs e receitas comprovadas. Inspecione as dependências reais; não finja ter acesso a Roblox Studio ou Blender.
@@ -27,8 +28,8 @@ Receba ideia, roteiro, referência visual ou episódio anterior. Se faltar rotei
 
 ## Execução
 
-1. Confirme que o guia está atualizado com o GitHub (`git pull --ff-only` na pasta do guia). Verifique o estado do projeto, assets acessíveis e capacidades das ferramentas.
-2. Defina ficha do episódio, plano de takes e orçamento de duração.
+1. Confirme que o guia está atualizado com o GitHub (`git pull --ff-only` na pasta do guia). Para produção técnica, verifique também o estado do projeto, assets acessíveis e capacidades das ferramentas.
+2. Desenvolva ou revise a história conforme story-development.md: entregue todas as cenas, separando falas literais de direção. Se o pedido for somente roteiro, termine após a revisão editorial. Para produção, converta a história aprovada em ficha do episódio, plano de takes e orçamento de duração.
 3. Reutilize receitas apropriadas sem impor o gênero do piloto.
 4. Faça animatic integral; valide junções, expressão e composição.
 5. Anime, ilumine, grave e renderize. Revise o vídeo completo, inclusive o som se disponível.

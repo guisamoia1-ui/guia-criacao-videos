@@ -1,13 +1,13 @@
 # Pipeline de produção
 
 ## 1. Briefing
-Defina projeto, protagonista, objetivo, conflito, recompensa, mistério seguinte e formato. Separe regra permanente de informação daquele universo. Um episódio começa com uma situação compreensível para quem não viu o anterior.
+Antes do planejamento técnico, aplique [story-development.md](story-development.md) e defina projeto, premissa, regra do mundo, protagonista, gancho imediato, objetivo, conflito, recompensa, conclusão, quebra de expectativa (quando apropriada), pista seguinte (se houver) e formato. Separe regra permanente de informação daquele universo. Um episódio começa com uma situação compreensível para quem não viu o anterior. Se a tarefa for somente roteiro, entregue a história completa e não prossiga para renderização.
 
 ## 2. Pré-produção
 - Inspecione os assets reais e seus drivers/rigs. Use nomes e versões verdadeiros.
 - Esboce os takes: entrada → ação → reação/revelação → saída. Dê tempo de leitura ao plano mais importante.
 - Faça um mapa curto de cenas e rotas físicas; não construa o que a câmera não verá.
-- Planeje duração pela história, não por uma fórmula fixa.
+- Planeje duração pela história, não por uma fórmula fixa. Mapeie normalmente 3–4 cenas narrativas e quantos takes forem necessários. Reserve tempo para diálogos e pausas, separando texto falado, emoção e ação para futura dublagem; ajuste lip-sync à faixa real quando estiver disponível.
 - Escolha quais receitas usar. Não force selfie, horário, terror ou glitch quando a história pede outra coisa.
 
 ## 3. Continuidade e câmera
@@ -42,7 +42,7 @@ Confira o vídeo em tamanho de celular, e inspecione os frames antes/depois de c
 - Existe ação duplicada, teleportação, clipping ou mudança de direção incoerente?
 - A fotografia destaca a informação importante?
 - O som, a voz e as legendas estão sincronizados? Se não houver acesso ao áudio, registre a limitação.
-- O final do episódio fornece material claro para a continuação?
+- O final resolve a pergunta do filme e entrega uma conclusão satisfatória? Se houver continuação, a pista e o estado final fornecem material claro para ela?
 - Os recursos de produção e suas versões estão preservados no local correto?
 
 Se houver problema, corrija a parte afetada; não regenere o vídeo inteiro por padrão.
