@@ -8,7 +8,7 @@ Antes do planejamento técnico, aplique [story-development.md](story-development
 - Esboce os takes: entrada → ação → reação/revelação → saída. Dê tempo de leitura ao plano mais importante.
 - Faça um mapa curto de cenas e rotas físicas; não construa o que a câmera não verá.
 - Planeje duração pela história, não por uma fórmula fixa. Mapeie normalmente 3–4 cenas narrativas e quantos takes forem necessários. Reserve tempo para diálogos e pausas, separando texto falado, emoção e ação para futura dublagem; ajuste lip-sync à faixa real quando estiver disponível.
-- Escolha quais receitas usar. Não force selfie, horário, terror ou glitch quando a história pede outra coisa.
+- Escolha quais receitas usar. Não force selfie, horário, terror ou glitch quando a história pede outra coisa. Defina o motivo de cada enquadramento (personagem, ação ou descoberta) e o campo de visão por take; teste a opção ultra-wide apenas quando solicitada ou justificada, conforme CAM-03 (CANDIDATA).
 
 ## 3. Continuidade e câmera
 Em cada junção, conserve o estado aplicável: posição espacial, sentido de movimento, velocidade, pose, mão, direção do olhar, orientação e distância da câmera, objetos, entidades, luz, horário e som. Um salto de tempo precisa ser compreensível.
@@ -18,6 +18,8 @@ Em cada junção, conserve o estado aplicável: posição espacial, sentido de m
 - J/L cuts: teste adiantar o áudio seguinte ou preservar o anterior para conectar imagens.
 - Tripé: abertura, posicionamento, estabilidade e recuperação coerentes. Não mostre a própria câmera como se fosse filmada por ela.
 - Não use textura VHS para esconder erros.
+- Considere a composição vertical durante toda a trajetória da câmera, não só nos keyframes. Rosto, mãos, objetos e efeito da ação precisam ser legíveis nos momentos relevantes; oclusões intencionais são permitidas somente se não esconderem informação narrativa.
+- Interações com objetos: mostre aproximação, contato, pegada/encaixe, deslocamento e consequência. Mantenha a origem da câmera coerente ao liberar as mãos (suporte, tripé ou corte motivado); não atravesse o personagem ou a geometria do cenário.
 - Salve o estado do último take no projeto da história, com referência ao vídeo final.
 
 ## 4. Atuação e fotografia
@@ -35,14 +37,15 @@ Faça uma montagem simples de todos os takes. Revise o roteiro e o mapa espacial
 - Em gameplay dramatizado, diferencie claramente animação narrativa de mecânica real.
 
 ## 6. Gate final
-Confira o vídeo em tamanho de celular, e inspecione os frames antes/depois de cada corte. Pergunte:
+Confira cada cena separadamente e depois o filme completo em tamanho de celular. Use prévias leves, reproduza trechos críticos em velocidade reduzida e examine frame a frame os contactos físicos, mudanças de pose e transições de câmera. Faça a primeira leitura sem som/legendas para testar a clareza visual. Pergunte:
 - O gancho é compreensível? A história entrega algo?
 - O personagem mantém a identidade, reage de modo apropriado e age com objetivo?
 - A câmera tem uma origem física? Cada movimento faz sentido?
-- Existe ação duplicada, teleportação, clipping ou mudança de direção incoerente?
-- A fotografia destaca a informação importante?
+- Existe ação duplicada, teleportação, clipping ou mudança de direção incoerente? Membros, mãos, acessórios e objetos mantêm geometria, visibilidade e continuidade do rig, sem desaparecer, atravessar ou soltar-se sem motivo diegético? Inspecione especialmente durante gestos, constraints e troca de pegada.
+- A fotografia destaca a informação importante? Em interações e entregas, é possível ver quem age, o objeto e a reação de quem recebe, sem mãos/props ocultarem o rosto ou a ação crítica? Compare a silhueta e a composição durante todo o take.
+- A regra do mundo é demonstrada por ações e consequências coerentes, inclusive entre protagonista, figurantes e ambiente?
 - O som, a voz e as legendas estão sincronizados? Se não houver acesso ao áudio, registre a limitação.
 - O final resolve a pergunta do filme e entrega uma conclusão satisfatória? Se houver continuação, a pista e o estado final fornecem material claro para ela?
 - Os recursos de produção e suas versões estão preservados no local correto?
 
-Se houver problema, corrija a parte afetada; não regenere o vídeo inteiro por padrão.
+**Bloqueadores de aprovação:** membro ou objeto desaparecendo sem causa narrativa, interseção de meshes visível, contato físico incoerente, rosto ou ação essencial ocultados, perda da informação por câmera/desfoque e quebra causal/espacial. Identifique cena, take e intervalo de tempo; encontre a causa no projeto, corrija somente o trecho afetado e compare a prévia antes/depois. Não regenere o vídeo inteiro por padrão nem declare aprovação com bloqueadores abertos. A revisão interna é por cena, sem exigir aceite do usuário a cada take.

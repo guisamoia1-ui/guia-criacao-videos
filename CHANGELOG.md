@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 — 2026-12-24
+- Gate de produção reforçado após revisão visual de UPTOWN: inspeção por cena e dos frames críticos; membros/objetos que desaparecem, clipping, contato incoerente, oclusões narrativas e câmera que compromete a leitura bloqueiam aprovação. Correções localizadas antes do render final.
+- CAM-03 adicionada como CANDIDATA: ultra-wide seletivo (referência 0.5x), comparação A/B com lente normal e avaliação de distorção/legibilidade/continuidade. Experimento opcional, não técnica validada.
+- Nenhuma receita anterior alterou de estado; não houve validação técnica de câmera ou rig.
+
 ## 0.2.0 — 2026-12-21
 - Direção criativa do MISTERS STUDIO: módulo de desenvolvimento de roteiros originais, mundos com regras próprias, gancho imediato, cenas com propósito e final completo.
 - Protagonista ativo, divertido e expressivo, com importância narrativa equivalente à do mundo. Falas naturais, separadas da direção e organizadas para futura dublagem no ElevenLabs.

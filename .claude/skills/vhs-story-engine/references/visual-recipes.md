@@ -1,11 +1,12 @@
 # Receitas visuais — índice enxuto
 
-Estado inicial: os exemplos abaixo têm evidência visual no piloto. Nenhum foi verificado no código, no rig ou nos arquivos do Blender/Roblox Studio; portanto nenhum é marcado VALIDADA. Não copie parâmetros inexistentes. Para detalhes de evidência, consulte pilot-evidence.md somente durante auditoria/revisão.
+As receitas iniciais VISUAL têm evidência visual no piloto. A receita CANDIDATA é uma hipótese para teste deliberado, fora do fluxo padrão. Nenhuma receita foi verificada no código, rig ou arquivos do Blender/Roblox Studio; nenhuma é marcada VALIDADA. Não copie parâmetros inexistentes. Para detalhes de evidência, consulte pilot-evidence.md somente durante auditoria/revisão.
 
 | ID | Técnica | Status |
 | --- | --- | --- |
 | CAM-01 | Selfie de descoberta + escala | VISUAL |
 | CAM-02 | Selfie → POV → selfie com bastão | VISUAL |
+| CAM-03 | Ultra-wide seletivo (referência 0.5x) | CANDIDATA |
 | ANIM-01 | Identidade e expressão do avatar | VISUAL |
 | TRANS-01 | Travessia da superfície da água | VISUAL |
 | CONT-01 | Horário diegético e passagem de tempo | VISUAL |
@@ -25,6 +26,14 @@ Estado inicial: os exemplos abaixo têm evidência visual no piloto. Nenhum foi 
 **Evite:** câmera teletransportada, rotação de 180° instantânea, mão atravessando objeto.
 **Implementação técnica:** a extrair: hierarquia do rig, pivô, constraints, interpolações e método de alternância.
 **Aceitação:** revisar antes/depois da transição e repetir com o personagem caminhando.
+
+## CAM-03 — Ultra-wide seletivo (referência 0.5x)
+**Status:** CANDIDATA; sugestão da direção em 2026-12-24 após revisão de enquadramentos congestionados. Ainda não há teste da solução.
+**Quando testar:** revelação de ambientes amplos ou verticais, selfie com protagonista e descoberta no mesmo plano, interação que exige rosto, mãos e ambiente legíveis simultaneamente. Não é lente padrão do filme.
+**Como dirigir:** compare uma câmera normal (referência 1x) com uma ultra-wide (referência visual 0.5x) no mesmo beat. Ajuste distância, ângulo, composição e campo de visão ao render vertical; mantenha a origem física e a continuidade da câmera. Centralize rostos e objetos importantes, preserve espaço ao redor e mantenha planos médios/fechados para expressões e falas quando funcionarem melhor.
+**Evite:** grande-angular exagerada, rosto/mãos esticados nas bordas, personagem pequeno, cenário dominando a ação, fisheye obrigatório, mudanças arbitrárias de lente, zoom para esconder defeitos do rig. Um plano mais aberto não substitui correção de oclusão ou clipping.
+**Implementação técnica:** a extrair e testar no projeto real; 0.5x é referência de linguagem de câmera de celular, não significa fixar um valor universal de lente/FOV nem aplicar um filtro de zoom. Registre câmera, lente/sensor ou FOV reais, resolução, posição e configuração utilizada.
+**Teste/aceitação:** prévias A/B do mesmo take em 9:16, com e sem ultra-wide; comparar leitura em celular, silhueta, escala, composição, distorção, continuidade e clareza da ação. Preferir a versão que contar melhor a história; documentar parâmetros e limitações. Só promover de estado conforme knowledge-policy.md após evidência e teste aprovado.
 
 ## ANIM-01 — Identidade e expressão
 **Quando:** qualquer protagonista recorrente.
