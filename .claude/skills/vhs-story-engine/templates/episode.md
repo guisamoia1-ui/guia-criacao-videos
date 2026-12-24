@@ -3,6 +3,9 @@
 Status do roteiro: rascunho | aprovado | em produção | finalizado
 
 ## Briefing
+Fita [número] de [total planejado]; papel no arco:
+O que já foi descoberto / o que esta fita revela / o que fica para depois:
+Estado emocional inicial → final:
 Título / premissa:
 Gancho imediato:
 Protagonista: [ficha ou referência autorizada]
@@ -21,7 +24,7 @@ Receitas selecionadas (produção): [IDs]
 Horário/local; pose/expressão; estado da câmera e mão; objetos; entidades próximas; iluminação/áudio; último acontecimento.
 
 ## Roteiro — cenas completas
-Normalmente 3–4 cenas. Repita o bloco para cada cena.
+Normalmente 3–4 cenas por fita (vídeo). Repita o bloco para cada cena; dê tempo de leitura à percepção, reação, ação e consequência.
 
 ### Cena [número] — [título]
 - Função narrativa / descoberta:
@@ -52,7 +55,8 @@ Mistério a resolver (se houver):
 Referência para último frame e versão do render (no repo do filme):
 
 ## QA
-[ ] Premissa original, gancho claro, cenas com função e conclusão/recompensa
+[ ] Premissa original, gancho claro, cenas com função e conclusão/recompensa própria da fita
+[ ] Progressão de descoberta e emoção coerente com o arco; ritmo claro, sem condensar toda a história
 [ ] Mundo próprio e protagonista ativo, expressivo e equilibrado
 [ ] Falas naturais, sem excesso e prontas para futura dublagem
 [ ] Identidade e atuação

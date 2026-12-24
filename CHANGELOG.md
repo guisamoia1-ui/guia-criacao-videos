@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 — 2026-12-24
+- Direção aprovada: 3–4 fitas/vídeos por história por padrão (mínimo 3 salvo exceção explícita); cada fita tem normalmente 3–4 cenas flexíveis, gancho, desenvolvimento e recompensa própria. Distingue história, fita, cena e take.
+- Mapa do arco e progressão de descobertas, desorientação, reação, exploração/aprendizado e transformação do protagonista antes da execução. Ritmo intenso sem comprimir a compreensão; QA verifica tempo de leitura e continuidade entre fitas.
+- Atualizadas skill, direção criativa, pipeline, templates e README. Nenhuma receita técnica promovida.
+
 ## 0.2.1 — 2026-12-24
 - Gate de produção reforçado após revisão visual de UPTOWN: inspeção por cena e dos frames críticos; membros/objetos que desaparecem, clipping, contato incoerente, oclusões narrativas e câmera que compromete a leitura bloqueiam aprovação. Correções localizadas antes do render final.
 - CAM-03 adicionada como CANDIDATA: ultra-wide seletivo (referência 0.5x), comparação A/B com lente normal e avaliação de distorção/legibilidade/continuidade. Experimento opcional, não técnica validada.

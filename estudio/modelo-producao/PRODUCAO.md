@@ -16,10 +16,12 @@ Origem dos assets (jogo, cenário próprio, biblioteca): ver `ASSETS.md`
 |---|---|---|---|
 | | | | |
 
-## Roteiros e episódios
-| Episódio | Título / logline | Situação | Arquivo |
-|---|---|---|---|
-| | | rascunho | `episodios/` |
+## Arco da história e mapa das fitas
+Premissa, conflito central, transformação do protagonista, conclusão:
+Planeje 3–4 fitas (vídeos) por história por padrão; cada fita contém cenas narrativas e recompensa própria.
+| Fita | Título / logline | Descoberta e mudança emocional | Recompensa / ligação à próxima | Situação | Arquivo |
+|---|---|---|---|---|---|
+| | | | | rascunho | `episodios/` |
 
 ## Estado de continuidade (último estado canônico)
 Último episódio publicado:

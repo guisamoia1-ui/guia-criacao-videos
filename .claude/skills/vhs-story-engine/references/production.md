@@ -1,13 +1,13 @@
 # Pipeline de produção
 
 ## 1. Briefing
-Antes do planejamento técnico, aplique [story-development.md](story-development.md) e defina projeto, premissa, regra do mundo, protagonista, gancho imediato, objetivo, conflito, recompensa, conclusão, quebra de expectativa (quando apropriada), pista seguinte (se houver) e formato. Separe regra permanente de informação daquele universo. Um episódio começa com uma situação compreensível para quem não viu o anterior. Se a tarefa for somente roteiro, entregue a história completa e não prossiga para renderização.
+Antes do planejamento técnico, aplique [story-development.md](story-development.md) e defina projeto, premissa, regra do mundo, protagonista, gancho imediato, objetivo, conflito, recompensa, conclusão, quebra de expectativa (quando apropriada), pista seguinte (se houver) e formato. Separe regra permanente de informação daquele universo. Planeje o arco de 3–4 fitas antes da produção, como definido em story-development.md. Cada fita é um vídeo publicável, não uma cena; começa com uma situação compreensível para quem não viu a anterior e avança a jornada sem revelar tudo de uma vez. Se a tarefa for somente roteiro, entregue a história completa e não prossiga para renderização.
 
 ## 2. Pré-produção
 - Inspecione os assets reais e seus drivers/rigs. Use nomes e versões verdadeiros.
 - Esboce os takes: entrada → ação → reação/revelação → saída. Dê tempo de leitura ao plano mais importante.
 - Faça um mapa curto de cenas e rotas físicas; não construa o que a câmera não verá.
-- Planeje duração pela história, não por uma fórmula fixa. Mapeie normalmente 3–4 cenas narrativas e quantos takes forem necessários. Reserve tempo para diálogos e pausas, separando texto falado, emoção e ação para futura dublagem; ajuste lip-sync à faixa real quando estiver disponível.
+- Planeje duração pela história, não por uma fórmula fixa. Mapeie normalmente 3–4 cenas narrativas por fita e quantos takes forem necessários. Reserve tempo para orientação no ambiente, percepção, reação, ação, consequência, diálogos e pausas, separando texto falado, emoção e ação para futura dublagem; ajuste lip-sync à faixa real quando estiver disponível.
 - Escolha quais receitas usar. Não force selfie, horário, terror ou glitch quando a história pede outra coisa. Defina o motivo de cada enquadramento (personagem, ação ou descoberta) e o campo de visão por take; teste a opção ultra-wide apenas quando solicitada ou justificada, conforme CAM-03 (CANDIDATA).
 
 ## 3. Continuidade e câmera
@@ -31,14 +31,14 @@ A emoção deve preceder a fala: olhos → cabeça → corpo → gesto/voz. Aç�
 - Use elementos de primeiro plano e profundidade para transmitir escala/deslocamento.
 
 ## 5. Animatic e finalização
-Faça uma montagem simples de todos os takes. Revise o roteiro e o mapa espacial antes do render caro. Só depois finalize materiais, VFX, edição, som, legendas e render.
+Faça uma montagem simples de todos os takes. Revise o roteiro, a distribuição de descobertas entre fitas, a progressão emocional e o mapa espacial antes do render caro. Se uma prévia parecer corrida ou incompreensível, replaneje o tempo e os beats em vez de acelerar ainda mais. Só depois finalize materiais, VFX, edição, som, legendas e render.
 - Use legendas apenas quando úteis. Não sobreponha rosto ou revelação.
 - A estética VHS precisa ser coerente, mas não obliterar a imagem.
 - Em gameplay dramatizado, diferencie claramente animação narrativa de mecânica real.
 
 ## 6. Gate final
 Confira cada cena separadamente e depois o filme completo em tamanho de celular. Use prévias leves, reproduza trechos críticos em velocidade reduzida e examine frame a frame os contactos físicos, mudanças de pose e transições de câmera. Faça a primeira leitura sem som/legendas para testar a clareza visual. Pergunte:
-- O gancho é compreensível? A história entrega algo?
+- O gancho é compreensível? A fita entrega sua própria recompensa e avança o arco? A descoberta e as reações têm tempo de leitura sem que o espectador precise das legendas para entender a causa e a consequência?
 - O personagem mantém a identidade, reage de modo apropriado e age com objetivo?
 - A câmera tem uma origem física? Cada movimento faz sentido?
 - Existe ação duplicada, teleportação, clipping ou mudança de direção incoerente? Membros, mãos, acessórios e objetos mantêm geometria, visibilidade e continuidade do rig, sem desaparecer, atravessar ou soltar-se sem motivo diegético? Inspecione especialmente durante gestos, constraints e troca de pegada.

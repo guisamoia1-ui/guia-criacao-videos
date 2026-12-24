@@ -19,7 +19,7 @@ Receba ideia, roteiro, referência visual ou episódio anterior. Se faltar rotei
 
 1. O explorador é divertido, curioso, expressivo e ativo: age, interage e tem personalidade, dando ao mundo a mesma importância que ao personagem. A câmera tem origem física: selfie, POV, tripé ou outra perspectiva explicada na narrativa.
 2. Primeiro ele percebe, depois reage, movimenta a câmera, revela e age. Ajuste emoção e ritmo ao gênero.
-3. Cada filme tem gancho imediato, começo, desenvolvimento, conclusão e recompensa própria; prepare viradas e deixe pista adicional somente quando fizer sentido. Use normalmente 3–4 cenas narrativas, sem transformar isso em limite obrigatório. Falas curtas, naturais, identificadas por personagem e prontas para futura dublagem no ElevenLabs.
+3. Uma história completa é planejada normalmente em 3–4 fitas/vídeos publicados (mínimo de 3, salvo direção explícita para formato independente ou diferente). Cada fita tem gancho imediato, desenvolvimento, recompensa própria e normalmente 3–4 cenas narrativas flexíveis; cena não é fita. Distribua descobertas, conflitos e evolução emocional entre fitas: não condense a jornada inteira num único vídeo nem confunda ritmo com pressa. Falas curtas, naturais, identificadas por personagem e prontas para futura dublagem no ElevenLabs.
 4. Planeje as transições e a continuidade antes da renderização; verifique pose, olhar, direção, objeto carregado, hora, câmera, ambiente e áudio.
 5. Não apresente uma dramatização como gameplay literal, nem invente funcionalidades de um jogo existente. Use assets autorizados.
 6. Comece reutilizando sistemas, rigs e receitas comprovadas. Inspecione as dependências reais; não finja ter acesso a Roblox Studio ou Blender.
@@ -29,7 +29,7 @@ Receba ideia, roteiro, referência visual ou episódio anterior. Se faltar rotei
 ## Execução
 
 1. Confirme que o guia está atualizado com o GitHub (`git pull --ff-only` na pasta do guia). Para produção técnica, verifique também o estado do projeto, assets acessíveis e capacidades das ferramentas.
-2. Desenvolva ou revise a história conforme story-development.md: entregue todas as cenas, separando falas literais de direção. Se o pedido for somente roteiro, termine após a revisão editorial. Para produção, converta a história aprovada em ficha do episódio, plano de takes e orçamento de duração.
+2. Desenvolva ou revise a história conforme story-development.md: entregue o arco completo das fitas e desenvolva as cenas de cada uma, separando falas literais de direção. Se o pedido for somente roteiro, termine após a revisão editorial. Para produção, converta a história aprovada em mapa das fitas e fichas de episódios, cada qual com plano de takes e orçamento de duração.
 3. Reutilize receitas apropriadas sem impor o gênero do piloto.
 4. Faça animatic integral; valide junções, expressão e composição.
 5. Anime, ilumine, grave e renderize. Revise o vídeo completo, inclusive o som se disponível.
