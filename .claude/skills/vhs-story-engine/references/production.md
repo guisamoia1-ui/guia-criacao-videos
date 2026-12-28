@@ -7,7 +7,7 @@ Antes do planejamento técnico, aplique [story-development.md](story-development
 - Inspecione os assets reais e seus drivers/rigs. Use nomes e versões verdadeiros.
 - Esboce os takes: entrada → ação → reação/revelação → saída. Dê tempo de leitura ao plano mais importante.
 - Faça um mapa curto de cenas e rotas físicas; não construa o que a câmera não verá.
-- Planeje duração pela história, não por uma fórmula fixa. Mapeie normalmente 3–4 cenas narrativas por fita e quantos takes forem necessários. Reserve tempo para orientação no ambiente, percepção, reação, ação, consequência, diálogos e pausas, separando texto falado, emoção e ação para futura dublagem; ajuste lip-sync à faixa real quando estiver disponível.
+- Planeje duração pela história, com mínimo de 60 s por fita por padrão salvo pedido contrário; não preencha tempo com caminhada passiva. Faça um animatic de beats com objetivo, gatilho, alteração de risco/informação/emoção, decisão e consequência; use densidade narrativa sem apressar momentos importantes. Mapeie normalmente 3–4 cenas narrativas por fita e quantos takes forem necessários. Reserve tempo para orientação no ambiente, percepção, reação, ação, consequência, diálogos e pausas, separando texto falado, emoção e ação para futura dublagem; ajuste lip-sync à faixa real quando estiver disponível.
 - Escolha quais receitas usar. Não force selfie, horário, terror ou glitch quando a história pede outra coisa. Defina o motivo de cada enquadramento (personagem, ação ou descoberta) e o campo de visão por take; teste a opção ultra-wide apenas quando solicitada ou justificada, conforme CAM-03 (CANDIDATA).
 
 ## 3. Continuidade e câmera
@@ -23,8 +23,8 @@ Em cada junção, conserve o estado aplicável: posição espacial, sentido de m
 - Salve o estado do último take no projeto da história, com referência ao vídeo final.
 
 ## 4. Atuação e fotografia
-A emoção deve preceder a fala: olhos → cabeça → corpo → gesto/voz. Ação sem fala também conta. Ajuste a intensidade à cena.
-- Em selfie, mantenha rosto legível e espaço para o elemento narrativo; não deixe chapéu ou mão bloquear a descoberta.
+A emoção deve preceder a fala: olhos → cabeça → corpo → gesto/voz. Ação sem fala também conta. Em drama/terror, utilize respiração, hesitação e postura antes de exagerar a expressão. Direcione cada fala por gatilho, destinatário, intenção, volume, pausa e ação; preserve linguagem natural e, quando cabível, coloquial/palavrões.
+- Em selfie, mantenha rosto legível e espaço para o elemento narrativo; não deixe chapéu ou mão bloquear a descoberta. Planeje planos mais abertos com bastão, corpo, gesto e ambiente juntos; não mantenha o protagonista fora da história por enquadramentos passivos ou close constante. Se a produção exigir 0.5x contínuo, preserve a lente nas aproximações e enquadramentos, sem tratá-la como técnica validada universal.
 - A câmera tem peso. Evite rotação mecânica, aceleração abrupta, tremor excessivo e enquadramento que não pode vir do equipamento.
 - Preserve silhueta, materiais e acessórios do personagem conforme sua ficha. Não substitua o avatar por uma figura genérica.
 - Noite: permita leitura no celular, use contraste e luz local sem apagar a geometria. Amanhecer: evolução coerente ou elipse deliberada.
@@ -39,7 +39,7 @@ Faça uma montagem simples de todos os takes. Revise o roteiro, a distribuição
 ## 6. Gate final
 Confira cada cena separadamente e depois o filme completo em tamanho de celular. Use prévias leves, reproduza trechos críticos em velocidade reduzida e examine frame a frame os contactos físicos, mudanças de pose e transições de câmera. Faça a primeira leitura sem som/legendas para testar a clareza visual. Pergunte:
 - O gancho é compreensível? A fita entrega sua própria recompensa e avança o arco? A descoberta e as reações têm tempo de leitura sem que o espectador precise das legendas para entender a causa e a consequência?
-- O personagem mantém a identidade, reage de modo apropriado e age com objetivo?
+- O personagem mantém a identidade, reage de modo apropriado e age com objetivo? A fita tem densidade dramática, acontecimentos em cada cena e falas situacionais, sem passeio vazio, narração de apresentador ou expressões sem motivação?
 - A câmera tem uma origem física? Cada movimento faz sentido?
 - Existe ação duplicada, teleportação, clipping ou mudança de direção incoerente? Membros, mãos, acessórios e objetos mantêm geometria, visibilidade e continuidade do rig, sem desaparecer, atravessar ou soltar-se sem motivo diegético? Inspecione especialmente durante gestos, constraints e troca de pegada.
 - A fotografia destaca a informação importante? Em interações e entregas, é possível ver quem age, o objeto e a reação de quem recebe, sem mãos/props ocultarem o rosto ou a ação crítica? Compare a silhueta e a composição durante todo o take.
@@ -47,5 +47,7 @@ Confira cada cena separadamente e depois o filme completo em tamanho de celular.
 - O som, a voz e as legendas estão sincronizados? Se não houver acesso ao áudio, registre a limitação.
 - O final resolve a pergunta do filme e entrega uma conclusão satisfatória? Se houver continuação, a pista e o estado final fornecem material claro para ela?
 - Os recursos de produção e suas versões estão preservados no local correto?
+
+**Interações mecânicas críticas:** portas, ferrolhos, puxadores e dobradiças: valide posição da mão, ponto de pegada, trajetória da folha, espaço livre e continuidade do braço/cotovelo/ombro durante abertura, passagem e soltura; inspecione frames críticos e velocidade reduzida. Não esconda braço ou clipping com cortes, desfoque ou glitch.
 
 **Bloqueadores de aprovação:** membro ou objeto desaparecendo sem causa narrativa, interseção de meshes visível, contato físico incoerente, rosto ou ação essencial ocultados, perda da informação por câmera/desfoque e quebra causal/espacial. Identifique cena, take e intervalo de tempo; encontre a causa no projeto, corrija somente o trecho afetado e compare a prévia antes/depois. Não regenere o vídeo inteiro por padrão nem declare aprovação com bloqueadores abertos. A revisão interna é por cena, sem exigir aceite do usuário a cada take.
