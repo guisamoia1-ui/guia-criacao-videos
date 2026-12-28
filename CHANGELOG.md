@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.3 — 2026-12-28
+- Nova direção editorial solicitada após a primeira versão de THE LAST GUEST: protagonista vive a história, espectador testemunha. Fitas com duração mínima de 60 s por padrão, beats causais densos, suspense/drama motivado, mundo com vida e comportamento ativo.
+- Direção de diálogos por gatilho, destinatário, intenção e interpretação; coloquialidade e palavrões contextuais permitidos, sem narração automática para a câmera. Atuação proporcional; planos mais abertos com bastão quando úteis à ação e escala.
+- Skill, referência de roteiro, pipeline, ficha de episódio e instrução de entrada atualizados. QA reforça contato em portas e mecanismos. São padrões editoriais e requisitos de revisão, não receitas técnicas validadas; nenhuma receita foi promovida.
+
 ## 0.2.2 — 2026-12-24
 - Direção aprovada: 3–4 fitas/vídeos por história por padrão (mínimo 3 salvo exceção explícita); cada fita tem normalmente 3–4 cenas flexíveis, gancho, desenvolvimento e recompensa própria. Distingue história, fita, cena e take.
 - Mapa do arco e progressão de descobertas, desorientação, reação, exploração/aprendizado e transformação do protagonista antes da execução. Ritmo intenso sem comprimir a compreensão; QA verifica tempo de leitura e continuidade entre fitas.
