@@ -32,7 +32,7 @@ A emoção deve preceder a fala: olhos → cabeça → corpo → gesto/voz. Aç�
 - Use elementos de primeiro plano e profundidade para transmitir escala/deslocamento.
 
 ## 5. Animatic e finalização
-Faça uma montagem simples de todos os takes. Revise o roteiro, a distribuição de descobertas entre fitas, a progressão emocional e o mapa espacial antes do render caro. Se uma prévia parecer corrida ou incompreensível, replaneje o tempo e os beats em vez de acelerar ainda mais. Só depois finalize materiais, VFX, edição, som, legendas e render.
+Faça uma montagem simples de todos os takes. Antes de investir em ambiente/VFX/voz/render, faça uma leitura editorial de gancho, frase-assinatura (fita 1), mini-viradas por cena, ação/efeito da ameaça, payoff e CTA falado em todas as fitas. Reescreva trechos vazios em vez de preencher com sons, detalhes ou aceleração. Revise o roteiro, a distribuição de descobertas entre fitas, a progressão emocional e o mapa espacial antes do render caro. Se uma prévia parecer corrida ou incompreensível, replaneje o tempo e os beats em vez de acelerar ainda mais. Só depois finalize materiais, VFX, edição, som, legendas e render.
 - Aplique a direção de voz e som ao corte: teste vozes, gere/edite efeitos por ação, sincronize com frames reais, preserve stems e master. Revise sem áudio, áudio isolado e master completo; marque etapas pendentes sem inventar execução.
 - Use legendas apenas quando úteis. Não sobreponha rosto ou revelação.
 - A estética VHS precisa ser coerente, mas não obliterar a imagem.
@@ -43,10 +43,11 @@ Confira cada cena separadamente e depois o filme completo em tamanho de celular.
 - O gancho é compreensível? A fita entrega sua própria recompensa e avança o arco? A descoberta e as reações têm tempo de leitura sem que o espectador precise das legendas para entender a causa e a consequência?
 - O personagem mantém a identidade, reage de modo apropriado e age com objetivo? A fita tem densidade dramática, acontecimentos em cada cena e falas situacionais, sem passeio vazio, narração de apresentador ou expressões sem motivação?
 - A câmera tem uma origem física? Cada movimento faz sentido?
-- Existe ação duplicada, teleportação, clipping ou mudança de direção incoerente? Membros, mãos, acessórios e objetos mantêm geometria, visibilidade e continuidade do rig, sem desaparecer, atravessar ou soltar-se sem motivo diegético? Inspecione especialmente durante gestos, constraints e troca de pegada.
+- Existe ação duplicada, teleportação não motivada pelo roteiro, clipping ou mudança de direção incoerente? Membros, mãos, acessórios e objetos mantêm geometria, visibilidade e continuidade do rig, sem desaparecer, atravessar ou soltar-se sem motivo diegético? Inspecione especialmente durante gestos, constraints e troca de pegada.
 - A fotografia destaca a informação importante? Em interações e entregas, é possível ver quem age, o objeto e a reação de quem recebe, sem mãos/props ocultarem o rosto ou a ação crítica? Compare a silhueta e a composição durante todo o take.
 - A regra do mundo é demonstrada por ações e consequências coerentes, inclusive entre protagonista, figurantes e ambiente?
 - O casting mantém identidade vocal e interpretação natural? Efeitos acompanham ações e materiais, ambientes têm perspectiva e transições coerentes, diálogos são inteligíveis e voz, imagem, efeitos e legendas estão sincronizados? Verifique fones/celular quando disponíveis; registre o que estiver pendente.
+- A fita começa com gancho e, na fita 1, contém a frase-assinatura aprovada? Cada cena tem microconflito/virada? A CTA está realmente falada pelo protagonista e legendada após a recompensa dramática?
 - O final resolve a pergunta do filme e entrega uma conclusão satisfatória? Se houver continuação, a pista e o estado final fornecem material claro para ela?
 - Os recursos de produção e suas versões estão preservados no local correto?
 

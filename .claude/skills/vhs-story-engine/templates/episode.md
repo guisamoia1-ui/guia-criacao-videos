@@ -7,7 +7,9 @@ Fita [número] de [total planejado]; papel no arco:
 O que já foi descoberto / o que esta fita revela / o que fica para depois:
 Estado emocional inicial → final:
 Título / premissa:
-Gancho imediato:
+Gancho imediato (primeiros 1–3 s):
+Frase-assinatura literal aprovada (fita 1; referência):
+CTA falado e legendado (todas as fitas; última: perfil/novo filme):
 Protagonista: [ficha ou referência autorizada]
 Gênero/atmosfera e identidade do mundo:
 Regra(s) do mundo que provocam acontecimentos:
@@ -30,6 +32,7 @@ Normalmente 3–4 cenas por fita (vídeo). Repita o bloco para cada cena; dê te
 
 ### Cena [número] — [título]
 - Função narrativa / descoberta:
+- Microconflito, mini-virada e consequência visível:
 - Ambiente e beats em ordem (gatilho → percepção/reação → ação/decisão → consequência):
 - Mudança dramática por beat (informação, risco, emoção ou relação):
 - Atuação, reações e interação:
@@ -72,6 +75,7 @@ Mistério a resolver (se houver):
 Referência para último frame e versão do render (no repo do filme):
 
 ## QA
+[ ] Frase-assinatura na fita 1, mini-virada por cena, gancho e recompensa de cada fita, CTA falado e legendado em todas; som natural sem preencher cenas vazias
 [ ] Premissa original, gancho claro, cenas com função e conclusão/recompensa própria da fita
 [ ] Progressão de descoberta e emoção coerente com o arco; ritmo claro, sem condensar toda a história
 [ ] Mundo próprio e protagonista ativo, expressivo e equilibrado

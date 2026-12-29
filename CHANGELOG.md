@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5 — 2026-12-29
+- Direção aprovada para TikTok/Reels/Shorts: roteiro/entretenimento primeiro, eventos e mini-viradas por cena, gancho imediato, antagonistas ativos e poderes criativos com regras/efeitos legíveis. Evitar cenas vazias, velocidade artificial e som/efeitos como preenchimento.
+- Preservar frase-assinatura já aprovada na fita 1 de cada história; CTA falado pelo protagonista ao fim de toda fita, com versão legendada e coda fora da ficção quando necessário. Não inventar texto canônico.
+- Som funcional e natural, respiração motivada, economia de recursos. Ajustados roteiro, skill, pipeline, QA e template. Diretrizes editoriais solicitadas; nenhuma receita técnica promovida, nenhuma garantia de retenção.
+
 ## 0.2.4 — 2026-12-28
 - Direção audiovisual integrada para todas as produções, solicitada pelo usuário: o roteiro inclui ação, casting, interpretação vocal para ElevenLabs, ambientes, foley, efeitos por ação, silêncio, perspectiva e mixagem, desde o planejamento.
 - Adicionada referência especializada audio-direction.md e campos de ficha vocal/cue sheet, com identidade recorrente, audições, parâmetros reais, sincronização ao corte, stems e QA. Claude executa com a integração disponível; nenhuma voz, efeito, integração ou técnica foi declarada testada ou validada.
