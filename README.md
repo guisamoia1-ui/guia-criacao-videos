@@ -1,8 +1,8 @@
 # Guia de Criação de Vídeos — VHS Story Engine
 
-Versão 0.2.5. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
+Versão 0.2.6. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
 
-**Este repositório é um guia, não um projeto de filme.** Não contém os modelos, os renders, os scripts originais do piloto ou uma implementação técnica já comprovada. As receitas iniciais têm evidência visual em prévias do PLUNGE; falta extrair do ambiente do Claude as implementações e testar sua portabilidade.
+**Este repositório é um guia com uma central de produção editorial autorizada.** Não contém os modelos, os renders, os scripts originais do piloto ou uma implementação técnica já comprovada. As receitas iniciais têm evidência visual em prévias do PLUNGE; falta extrair do ambiente do Claude as implementações e testar sua portabilidade.
 
 ## Começar
 
@@ -77,3 +77,7 @@ Estado de continuidade: [se for continuação]
 ```
 
 Não armazene tokens de acesso, caminhos pessoais, arquivos .blend/.rbxl ou vídeos neste guia. Mantenha o material pesado em um repositório de assets ou armazenamento apropriado. Registre apenas referências estáveis, versões e instruções necessárias.
+
+## Central de produções — MISTERS STUDIO
+
+Acesse [producoes/README.md](producoes/README.md) para os três novos filmes, instruções, roteiros, pranchas originais leves e relatórios. Somente a pasta editorial específica contém conteúdo de histórias; renders, modelos executáveis, dados privados e mídias pesadas permanecem fora do Git.

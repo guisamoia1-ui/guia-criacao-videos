@@ -21,8 +21,8 @@ Para promover:
 - CLAUDE.md: alvo interno de 10–20 linhas; regras universais apenas.
 - SKILL.md: alvo interno de até 80 linhas; carregamento seletivo.
 - Receitas: alvo de 8–20 linhas cada. Agrupar inicialmente; dividir em módulos por assunto só quando a biblioteca crescer.
-- Não armazenar prompts antigos, vídeos, frames redundantes, arquivos de render, assets pesados, diálogos inteiros, transcrições de chats nem detalhes específicos da história.
-- Estado de episódios, mapas, falas, IDs e personagens específicos vivem no repo do filme. Assets reutilizáveis vivem em biblioteca autorizada à parte, com ponteiros versionados. Sem credenciais, tokens ou caminhos pessoais.
+- Na biblioteca universal, não armazenar prompts antigos, vídeos, frames redundantes, arquivos de render, assets pesados, diálogos inteiros, transcrições de chats nem detalhes específicos da história. A exceção editorial abaixo não permite mídia pesada/segredos e não transforma roteiro em receita validada.
+- Estado de episódios, mapas, falas, IDs e personagens específicos vivem no repo do filme; exceção autorizada pelo proprietário em 29/12/2026: direção, roteiros, pranchas e relatórios editoriais leves de produções solicitadas vivem isolados em `producoes/` no guia. A biblioteca universal segue livre desse conteúdo. Assets reutilizáveis vivem em biblioteca autorizada à parte, com ponteiros versionados. Sem credenciais, tokens ou caminhos pessoais.
 - Não importamos todos os Markdown na inicialização. Utilize links e carregue apenas o módulo necessário.
 
 ## Revisão após cada vídeo

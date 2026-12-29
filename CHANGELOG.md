@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.6 — 2026-12-29
+- Central editorial autorizada `producoes/`: três filmes originais, 14 fitas, direção master e pranchas autorais, fila de execução e retorno Claude → ChatGPT. Separação explícita da biblioteca universal, mídias pesadas e projetos executáveis continuam proibidos. Política de autorização e QA preservada.
+- Nenhum filme foi renderizado neste commit; não promove técnicas ao status VALIDADA.
+
 ## 0.2.5 — 2026-12-29
 - Direção aprovada para TikTok/Reels/Shorts: roteiro/entretenimento primeiro, eventos e mini-viradas por cena, gancho imediato, antagonistas ativos e poderes criativos com regras/efeitos legíveis. Evitar cenas vazias, velocidade artificial e som/efeitos como preenchimento.
 - Preservar frase-assinatura já aprovada na fita 1 de cada história; CTA falado pelo protagonista ao fim de toda fita, com versão legendada e coda fora da ficção quando necessário. Não inventar texto canônico.
