@@ -8,6 +8,7 @@ Antes do planejamento técnico, aplique [story-development.md](story-development
 - Esboce os takes: entrada → ação → reação/revelação → saída. Dê tempo de leitura ao plano mais importante.
 - Faça um mapa curto de cenas e rotas físicas; não construa o que a câmera não verá.
 - Planeje duração pela história, com mínimo de 60 s por fita por padrão salvo pedido contrário; não preencha tempo com caminhada passiva. Faça um animatic de beats com objetivo, gatilho, alteração de risco/informação/emoção, decisão e consequência; use densidade narrativa sem apressar momentos importantes. Mapeie normalmente 3–4 cenas narrativas por fita e quantos takes forem necessários. Reserve tempo para orientação no ambiente, percepção, reação, ação, consequência, diálogos e pausas, separando texto falado, emoção e ação para futura dublagem; ajuste lip-sync à faixa real quando estiver disponível.
+- Planeje casting, ficha vocal, falas dirigidas e cue sheet de ambientes, foley, efeitos e silêncio junto dos takes; siga [audio-direction.md](audio-direction.md). Antes do lip-sync, use duração/atuação real de voz quando disponível.
 - Escolha quais receitas usar. Não force selfie, horário, terror ou glitch quando a história pede outra coisa. Defina o motivo de cada enquadramento (personagem, ação ou descoberta) e o campo de visão por take; teste a opção ultra-wide apenas quando solicitada ou justificada, conforme CAM-03 (CANDIDATA).
 
 ## 3. Continuidade e câmera
@@ -32,6 +33,7 @@ A emoção deve preceder a fala: olhos → cabeça → corpo → gesto/voz. Aç�
 
 ## 5. Animatic e finalização
 Faça uma montagem simples de todos os takes. Revise o roteiro, a distribuição de descobertas entre fitas, a progressão emocional e o mapa espacial antes do render caro. Se uma prévia parecer corrida ou incompreensível, replaneje o tempo e os beats em vez de acelerar ainda mais. Só depois finalize materiais, VFX, edição, som, legendas e render.
+- Aplique a direção de voz e som ao corte: teste vozes, gere/edite efeitos por ação, sincronize com frames reais, preserve stems e master. Revise sem áudio, áudio isolado e master completo; marque etapas pendentes sem inventar execução.
 - Use legendas apenas quando úteis. Não sobreponha rosto ou revelação.
 - A estética VHS precisa ser coerente, mas não obliterar a imagem.
 - Em gameplay dramatizado, diferencie claramente animação narrativa de mecânica real.
@@ -44,7 +46,7 @@ Confira cada cena separadamente e depois o filme completo em tamanho de celular.
 - Existe ação duplicada, teleportação, clipping ou mudança de direção incoerente? Membros, mãos, acessórios e objetos mantêm geometria, visibilidade e continuidade do rig, sem desaparecer, atravessar ou soltar-se sem motivo diegético? Inspecione especialmente durante gestos, constraints e troca de pegada.
 - A fotografia destaca a informação importante? Em interações e entregas, é possível ver quem age, o objeto e a reação de quem recebe, sem mãos/props ocultarem o rosto ou a ação crítica? Compare a silhueta e a composição durante todo o take.
 - A regra do mundo é demonstrada por ações e consequências coerentes, inclusive entre protagonista, figurantes e ambiente?
-- O som, a voz e as legendas estão sincronizados? Se não houver acesso ao áudio, registre a limitação.
+- O casting mantém identidade vocal e interpretação natural? Efeitos acompanham ações e materiais, ambientes têm perspectiva e transições coerentes, diálogos são inteligíveis e voz, imagem, efeitos e legendas estão sincronizados? Verifique fones/celular quando disponíveis; registre o que estiver pendente.
 - O final resolve a pergunta do filme e entrega uma conclusão satisfatória? Se houver continuação, a pista e o estado final fornecem material claro para ela?
 - Os recursos de produção e suas versões estão preservados no local correto?
 

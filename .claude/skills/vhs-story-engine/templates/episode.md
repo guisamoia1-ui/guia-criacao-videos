@@ -37,11 +37,25 @@ Normalmente 3–4 cenas por fita (vídeo). Repita o bloco para cada cena; dê te
 - Falas literais: [personagem | destinatário | gatilho | intenção/subtexto | volume/pausa | fala exata]; indique silêncio motivado quando útil.
 - Consequência e transição:
 
+## Ficha vocal / casting
+Referência da voz recorrente e aprovação: [ficha do estúdio ou produção]; idioma de áudio e idiomas das legendas (distinguir versões dubladas).
+| Personagem | Perfil vocal e contraste | Voz/ID/modelo reais, configurações e amostra | Status |
+| --- | --- | --- | --- |
+| | | | pendente |
+
 ## Falas para dublagem (ElevenLabs)
 Lista única em ordem narrativa. Repita exatamente as falas das cenas; não inclua instruções no texto da voz. Duração/voz real, sincronização e gravação ficam pendentes quando ainda não existem.
-| Cena / take | Personagem | Idioma | Destinatário/gatilho | Intenção/volume | Fala exata | Momento/pausa |
-| --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | |
+| ID / cena / take | Entrada–saída prevista/real | Personagem / voz | Idioma | Destinatário/gatilho | Intenção, volume, ritmo, pausa | Fala exata | Arquivo/duração real |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | | |
+
+## Cue sheet sonoro (todos os episódios)
+Planeje no roteiro; reancore os tempos ao corte real. Consulte [audio-direction.md](../references/audio-direction.md).
+| ID / cena / intervalo ou frame | Ação/gatilho e fonte | Categoria | Material, distância, direção, intensidade e duração | Prompt de geração | Mix/transição/arquivo e status |
+| --- | --- | --- | --- | --- | --- |
+| | | AMB / FOLEY / SFX / VOX / SILÊNCIO | | | |
+
+Leitos de ambiente por espaço; prioridades de mix; silêncio dramático; continuidade sonora inicial/final; música somente quando apropriada e autorizada.
 
 ## Plano de takes (quando for produzir)
 | ID / tempo | Ação e emoção | Câmera/luz/som | Entrada e saída |
@@ -65,6 +79,7 @@ Referência para último frame e versão do render (no repo do filme):
 [ ] Falas naturais, situacionais, com destinatário, gatilho, subtexto e interpretação; prontas para dublagem
 [ ] Identidade e atuação
 [ ] Câmera e junções
-[ ] Iluminação, leitura e áudio (verificado ou pendente)
+[ ] Iluminação e leitura visual
+[ ] Ficha vocal, roteiro de voz, cue sheet, efeitos sincronizados, perspectiva, mixagem e continuidade; testes de áudio/voz/legendas (verificados ou pendentes)
 [ ] Recompensa e continuidade (se houver)
 [ ] Arquivos e dependências acessíveis (quando for produzir)

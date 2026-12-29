@@ -1,6 +1,6 @@
 # Guia de Criação de Vídeos — VHS Story Engine
 
-Versão 0.2.2. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
+Versão 0.2.4. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
 
 **Este repositório é um guia, não um projeto de filme.** Não contém os modelos, os renders, os scripts originais do piloto ou uma implementação técnica já comprovada. As receitas iniciais têm evidência visual em prévias do PLUNGE; falta extrair do ambiente do Claude as implementações e testar sua portabilidade.
 
@@ -35,6 +35,7 @@ Documentação: https://code.claude.com/docs/en/skills e https://code.claude.com
 | CLAUDE.md | Instruções breves para trabalhar neste repositório |
 | .claude/skills/vhs-story-engine/SKILL.md | Ponto de entrada da produção |
 | references/story-development.md | Direção criativa: premissa original, arco, cenas, protagonista e diálogos para dublagem |
+| references/audio-direction.md | Casting, direção vocal, ElevenLabs, efeitos por ação, cue sheet, mixagem e QA sonoro |
 | references/production.md | Planejamento, execução, continuidade, QA |
 | references/visual-recipes.md | Receitas visuais candidatas e como aceitá-las |
 | references/knowledge-policy.md | Critérios de admissão e revisão |
@@ -59,7 +60,7 @@ Os caminhos references/ e templates/ desta tabela são relativos à pasta da ski
 
 ```text
 /vhs-story-engine
-Consulte references/story-development.md. Desenvolva esta ideia em uma história original VHS/VLOG com 3–4 fitas/vídeos (mínimo de 3 por padrão), gancho por fita, mundo marcante, explorador ativo e evolução emocional. Planeje o arco completo, normalmente 3–4 cenas por fita, falas naturais prontas para ElevenLabs e recompensas próprias; não renderize ainda.
+Consulte references/story-development.md. Desenvolva esta ideia em uma história original VHS/VLOG com 3–4 fitas/vídeos (mínimo de 3 por padrão), gancho por fita, mundo marcante, explorador ativo e evolução emocional. Planeje o arco completo, normalmente 3–4 cenas por fita, falas naturais dirigidas para ElevenLabs, ficha vocal, mapa de efeitos/ambientes/silêncios e recompensas próprias; não renderize ainda.
 Ideia/referência: [texto]
 Idioma e tom: [se definidos]
 ```

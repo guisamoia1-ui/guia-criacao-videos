@@ -36,12 +36,12 @@ Distribua a progressão entre fitas: apresentação/desorientação, exploraçã
 - A expressão deve ser consequência da experiência. Olhar, respiração, postura, mãos, hesitação, silêncio e microexpressões podem substituir caretas. Evite sorriso automático e falas genéricas. Não confunda atuação contida com personagem inerte.
 - Prepare vozes distintas, falas literais curtas em EN e tradução PT-BR quando solicitado, interpretação separada da fala e tempo realista. Teste a cena com a interpretação/áudio antes de concluir lip-sync. O som também narra: distância, direção, textura, silêncio e mudança de acústica têm causa visível ou coerente no mundo.
 
-## 5. Entrega do roteiro para revisão e futura dublagem
+## 5. Entrega do roteiro de ação, voz e som
 Quando pedirem roteiro, entregue as cenas completas no chat antes de converter tudo em execução técnica. Use o [template de episódio](../templates/episode.md) na ficha da produção; não registre falas ou histórias específicas neste guia universal.
 - Apresente título, premissa, gancho, tom, regra do mundo, objetivo/conflito e resolução do arco. Antes das cenas, apresente o mapa das 3–4 fitas: título, papel no arco, descoberta/conflito, mudança emocional, recompensa própria, ligação com a próxima e duração alvo flexível.
 - Para cada cena: objetivo narrativo, estado inicial, gatilhos sensoriais, beats com percepção/reação/decisão/consequência, atuação, câmera de origem crível, diálogos com intenção, som/pausas, estado final e transição motivada. Reserve tempo para a fala ou reação importante e para o espectador ler o cenário. O roteiro deve permitir visualizar toda a história.
 - Escreva cada fala literal, curta e natural, separada das instruções de atuação; identifique personagem, idioma solicitado, emoção/intenção e posição no take. Não obrigue uma fala por take; inclua silêncio intencional. Se houver interação, diferencie as vozes. Prepare falas individuais para gravar no ElevenLabs depois: sem narração desnecessária nem notas técnicas dentro do texto falado.
-- Ao final, organize as falas em ordem de gravação por cena/personagem, sem alterar o texto aprovado. Antes de animar a boca, planeje espaço para a duração real da voz; marque áudio e lip-sync como pendentes quando ainda não existem.
+- Ao final, organize as falas em ordem de gravação por cena/personagem, sem alterar o texto aprovado. Em todas as fitas, entregue também ficha vocal e mapa sonoro por ação conforme [audio-direction.md](audio-direction.md), com ambiente, foley, efeitos, pausas, perspectiva e direção de mixagem. Antes de animar a boca, planeje espaço para a duração real da voz; marque áudio e lip-sync como pendentes quando ainda não existem.
 - Se o objetivo for apenas criar ou revisar roteiros, não renderize, não altere assets e não imponha validação técnica. Quando a história estiver aprovada ou a produção integral for solicitada, siga [production.md](production.md).
 
 ## 6. Revisão editorial

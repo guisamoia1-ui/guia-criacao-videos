@@ -11,6 +11,15 @@ Origem dos assets (jogo, cenário próprio, biblioteca): ver `ASSETS.md`
 |---|---|---|---|---|
 | | | | | |
 
+## Identidade vocal e sonora
+- Referência autorizada da voz recorrente do explorador e estado de aprovação:
+- Idioma de áudio / idiomas das legendas / versões dubladas, se pedidas:
+| Personagem | Perfil e interpretação | Voz/ID/modelo reais | Amostra e versão aprovada |
+|---|---|---|---|
+| | | | |
+- Identidade sonora do universo (ambientes, materiais, motivos, dinâmica, perspectiva e silêncio):
+- Stems, cues e versões da mixagem vivem nesta produção; credenciais nunca entram na ficha.
+
 ## Ambientes
 | Local | Função na história | Luz / horário típico | Asset ou cena |
 |---|---|---|---|

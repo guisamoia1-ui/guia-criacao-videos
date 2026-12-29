@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.4 — 2026-12-28
+- Direção audiovisual integrada para todas as produções, solicitada pelo usuário: o roteiro inclui ação, casting, interpretação vocal para ElevenLabs, ambientes, foley, efeitos por ação, silêncio, perspectiva e mixagem, desde o planejamento.
+- Adicionada referência especializada audio-direction.md e campos de ficha vocal/cue sheet, com identidade recorrente, audições, parâmetros reais, sincronização ao corte, stems e QA. Claude executa com a integração disponível; nenhuma voz, efeito, integração ou técnica foi declarada testada ou validada.
+- Atualizadas skill, pipeline, roteiro, templates, README e validador; preservados os padrões narrativos existentes.
+
 ## 0.2.3 — 2026-12-28
 - Nova direção editorial solicitada após a primeira versão de THE LAST GUEST: protagonista vive a história, espectador testemunha. Fitas com duração mínima de 60 s por padrão, beats causais densos, suspense/drama motivado, mundo com vida e comportamento ativo.
 - Direção de diálogos por gatilho, destinatário, intenção e interpretação; coloquialidade e palavrões contextuais permitidos, sem narração automática para a câmera. Atuação proporcional; planos mais abertos com bastão quando úteis à ação e escala.
