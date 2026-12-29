@@ -18,4 +18,4 @@
 | OCEAN | 04 — The Choice | PENDENTE | — |
 | OCEAN | 05 — Let the Sky Breathe | PENDENTE | — |
 
-Último checkpoint (Claude, 29/12/2026, 20:02 BRT): 2 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+Último checkpoint (Claude, 29/12/2026, 20:03 BRT): 1 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
