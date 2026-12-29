@@ -3,7 +3,7 @@
 
 | Filme | Fita | Estado | Relatório / EN / PT-BR |
 |---|---|---|---|
-| JAR | 01 — The Eye in the Sky | PENDENTE | — |
+| JAR | 01 — The Eye in the Sky | RENDERIZANDO | animatic conferido; render final em curso |
 | JAR | 02 — No Air | PENDENTE | — |
 | JAR | 03 — The Collector | PENDENTE | — |
 | JAR | 04 — Open Every Jar | PENDENTE | — |
@@ -18,4 +18,4 @@
 | OCEAN | 04 — The Choice | PENDENTE | — |
 | OCEAN | 05 — Let the Sky Breathe | PENDENTE | — |
 
-Último checkpoint: roteiros e direção visual (pré-produção). Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+Último checkpoint (Claude, 29/12/2026, 17:32 BRT): JAR 01 em render final; JAR 02 montada, em animatic. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
