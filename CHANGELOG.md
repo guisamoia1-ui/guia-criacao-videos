@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 — 2026-12-30
+- **Reformulação narrativa após a revisão das 14 fitas:** história nua causal com final definido antes de estética e takes; bíblia do filme com regra demonstrável, personagens ativos, mapa de causa/efeito, pistas/payoff e leitura do espectador; roteiros por beat com evidência visual, atuação e cue sheet. Novo template de filme e ficha de episódio reformulada, skill e pontos de entrada atualizados.
+- QA separa simulação editorial de teste cego real, exige animatic integral, escuta efetiva e validação de contato/veículos/portais; P0 ou teste crítico NOT TESTED bloqueiam aprovação. Preserva assinatura, CTA, duração, identidade e versões de legenda. Não autoriza reexecução automática das 14 fitas existentes nem promove técnica validada.
+
 ## 0.2.6 — 2026-12-29
 - Central editorial autorizada `producoes/`: três filmes originais, 14 fitas, direção master e pranchas autorais, fila de execução e retorno Claude → ChatGPT. Separação explícita da biblioteca universal, mídias pesadas e projetos executáveis continuam proibidos. Política de autorização e QA preservada.
 - Nenhum filme foi renderizado neste commit; não promove técnicas ao status VALIDADA.
