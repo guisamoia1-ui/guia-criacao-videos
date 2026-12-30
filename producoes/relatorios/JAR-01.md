@@ -34,7 +34,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Voz e efeito sincronizados | PASS | vozes a até 20 ms do previsto; três efeitos entram de 90 a 130 ms adiantados (dedo no vidro, sineta, pedra) |
 | Respiração controlada | PASS | nenhuma faixa de respiração alta na mixagem |
 | CTA vocal final | PASS | 1:16,25 a 1:19,25 |
-| Legendas EN e PT-BR | PASS | 9 blocos em cada versão, 0 ausentes, conferidos no vídeo exportado |
+| Legendas EN e PT-BR | PASS | 9 blocos em EN e 9 em PT-BR, 0 ausentes, conferidos no vídeo exportado |
 | Volume | PASS | EN -15.5 LUFS, pico -1.1 dB; PT-BR -15.5 LUFS, pico -1.0 dB |
 | Duração de 60 s ou mais | PASS | 79.40 s |
 | Áudio e imagem decodificam | PASS | leitura completa dos dois arquivos, sem erro, sem quadro preto ou repetido fora do previsto |

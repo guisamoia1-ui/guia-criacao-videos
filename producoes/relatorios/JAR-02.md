@@ -32,7 +32,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Poder e ação | PASS | o gigante age pelo olho na saída e pela mão sobre os frascos |
 | Voz natural | NÃO TESTADO | depende de escuta |
 | Voz e efeito sincronizados | PASS | medidos por instante na mixagem |
-| Legendas EN e PT-BR | PASS | 9 blocos em cada versão, 0 ausentes, conferidos no vídeo exportado |
+| Legendas EN e PT-BR | PASS | 9 blocos em EN e 11 em PT-BR, 0 ausentes, conferidos no vídeo exportado |
 | Volume | PASS | EN -15.5 LUFS, pico -0.9 dB; PT-BR -15.5 LUFS, pico -1.0 dB |
 | Duração de 60 s ou mais | PASS | 82.20 s |
 | Áudio e imagem decodificam | PASS | leitura completa dos dois arquivos, sem erro, sem quadro preto ou repetido fora do previsto |

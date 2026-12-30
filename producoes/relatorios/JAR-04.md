@@ -32,7 +32,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Poder e ação | PASS | o puxão do próprio Colecionador é o que abre as tampas; a abertura do jardim é pequena para a mão dele |
 | Voz natural | NÃO TESTADO | depende de escuta |
 | Voz e efeito sincronizados | PASS | vozes a até 25 ms do instante marcado; três efeitos entram cerca de 0,1 s antes da marca |
-| Legendas EN e PT-BR | PASS | 8 blocos em cada versão, 0 ausentes, conferidos no vídeo exportado |
+| Legendas EN e PT-BR | PASS | 8 blocos em EN e 8 em PT-BR, 0 ausentes, conferidos no vídeo exportado |
 | Volume | PASS | EN -15.5 LUFS, pico -1.1 dB; PT-BR -15.5 LUFS, pico -1.2 dB |
 | Duração de 60 s ou mais | PASS | 87.00 s |
 | Áudio e imagem decodificam | PASS | leitura completa dos dois arquivos, sem erro, sem quadro preto ou repetido fora do previsto |
