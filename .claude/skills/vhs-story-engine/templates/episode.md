@@ -1,89 +1,56 @@
-# [Universo] — [DAY/TAPE/PART]
-
-Status do roteiro: rascunho | aprovado | em produção | finalizado
-
-## Briefing
-Fita [número] de [total planejado]; papel no arco:
-O que já foi descoberto / o que esta fita revela / o que fica para depois:
-Estado emocional inicial → final:
-Título / premissa:
-Gancho imediato (primeiros 1–3 s):
-Frase-assinatura literal aprovada (fita 1; referência):
-CTA falado e legendado (todas as fitas; última: perfil/novo filme):
-Protagonista: [ficha ou referência autorizada]
-Gênero/atmosfera e identidade do mundo:
-Regra(s) do mundo que provocam acontecimentos:
-Objetivo:
-Conflito:
-Recompensa / conclusão:
-Quebra de expectativa (se apropriada):
-Pista final (se continuação):
-Duração alvo (mínimo 60 s por padrão) / idioma das falas:
-Necessidade imediata do protagonista / o que sabe e não sabe:
-Direção de gênero e registro da voz (humor, tensão, linguagem coloquial):
-Assets e ferramentas disponíveis (quando aplicável):
-Receitas selecionadas (produção): [IDs]
-
-## Estado inicial
-Horário/local; pose/expressão; estado da câmera e mão; objetos; entidades próximas; iluminação/áudio; último acontecimento.
-
+# [Universo] — [TAPE n de N] — ficha de direção 0.3.0
+Status editorial: rascunho | aprovado | bloqueado; status técnico separado: não iniciado | preview | QA | bloqueado | aprovado.
+## Contrato da fita — ligada à bíblia do filme
+Link/versão da bíblia; título; papel no arco; o que a audiência sabe/não sabe; contexto para quem chegou agora.
+Gancho 0–3s: acontecimento concreto (visível/audível):
+Frase-assinatura literal aprovada da fita 1 (fonte; se ausente, pendente):
+Objetivo imediato e por quê; obstáculo; decisão e custo; estado emocional inicial → final:
+Micro-história: causa → tentativa → consequência → recompensa → gancho (ou desfecho):
+CTA falado e legendado (última fita: seguir próxima história); duração alvo ≥60s salvo pedido explícito; idioma de áudio / legendas:
+Locações/rotas, pranchas autorais, luz, proporção, identidade de personagens, assets disponíveis (quando aplicável), receitas selecionadas:
+## Estado inicial (continuidade)
+Local, horário, posição/olhar, objetos e mãos, origem da câmera, entidades, som, conhecimento de cada personagem, última consequência.
 ## Roteiro — cenas completas
-Normalmente 3–4 cenas por fita (vídeo). Repita o bloco para cada cena; dê tempo de leitura à percepção, reação, ação e consequência.
-
-### Cena [número] — [título]
-- Função narrativa / descoberta:
-- Microconflito, mini-virada e consequência visível:
-- Ambiente e beats em ordem (gatilho → percepção/reação → ação/decisão → consequência):
-- Mudança dramática por beat (informação, risco, emoção ou relação):
-- Atuação, reações e interação:
-- Câmera, revelação visual, luz e ambiente sonoro:
-- Falas literais: [personagem | destinatário | gatilho | intenção/subtexto | volume/pausa | fala exata]; indique silêncio motivado quando útil.
-- Consequência e transição:
-
+Repetir normalmente 3–4 cenas flexíveis. Cena [n] / janela de tempo / título dramático:
+- Objetivo, quem está ali, obstáculo, estado inicial, mini-virada, resultado e por que inicia a próxima.
+- Locações e staging: posições em relação à câmera/objeto/ameaça, entradas/saídas, espaço livre, âncoras, iluminação, elementos móveis com função.
+| Beat/timing previsto | Gatilho visível/audível + percepção/reação | Decisão e ação (quem/como) | Efeito material e resposta | O que espectador entende | Câmera e som |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+- Diálogos literais por beat, não paráfrases. Indicar fala, personagem, destinatário, gatilho, intenção/volume/ritmo, reação do interlocutor; atuação e pausa; EN/PT-BR conforme pedido.
+- Ações críticas: mão/pegada/apoio da câmera, trajetória/obstáculo, físico antes e depois, consequência no quadro; plano de preview e frames a validar. Se for corrida, indicar ameaça, percurso, mudança de vantagem, reação vocal, passos e destino; se veículo/portal, coerência do movimento e continuidade espacial. 
+- Estado final, transição motivada, mudança perceptível. 
 ## Ficha vocal / casting
-Referência da voz recorrente e aprovação: [ficha do estúdio ou produção]; idioma de áudio e idiomas das legendas (distinguir versões dubladas).
-| Personagem | Perfil vocal e contraste | Voz/ID/modelo reais, configurações e amostra | Status |
+Referência da voz recorrente aprovada; idioma de áudio/legendas; identidade emocional.
+| Personagem | Perfil vocal e contraste | Voz/ID/modelo reais, configurações/amostra | Status |
 | --- | --- | --- | --- |
 | | | | pendente |
-
-## Falas para dublagem (ElevenLabs)
-Lista única em ordem narrativa. Repita exatamente as falas das cenas; não inclua instruções no texto da voz. Duração/voz real, sincronização e gravação ficam pendentes quando ainda não existem.
-| ID / cena / take | Entrada–saída prevista/real | Personagem / voz | Idioma | Destinatário/gatilho | Intenção, volume, ritmo, pausa | Fala exata | Arquivo/duração real |
+## Diálogos para ElevenLabs
+Única lista em ordem narrativa; texto literal idêntico ao das cenas; não pronunciar instruções. 
+| ID / cena/beat | Entrada–saída prevista/real | Personagem/voz | Destinatário/gatilho | Intenção, intensidade, ritmo, pausa/reação | Fala EN (ou idioma pedido) | Legenda PT-BR (se pedida) | Arquivo/duração real |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | | |
-
-## Cue sheet sonoro (todos os episódios)
-Planeje no roteiro; reancore os tempos ao corte real. Consulte [audio-direction.md](../references/audio-direction.md).
-| ID / cena / intervalo ou frame | Ação/gatilho e fonte | Categoria | Material, distância, direção, intensidade e duração | Prompt de geração | Mix/transição/arquivo e status |
+## Cue sheet por ação — todos os episódios
+Som planejado com imagem, sincronizar ao corte real. [Direção](../references/audio-direction.md).
+| ID / beat / frame | Ação/gatilho e fonte | Categoria AMB/FOLEY/SFX/VOX/SILÊNCIO | Material, distância, direção, intensidade, duração | Prompt original de geração | Prioridade/mix/transição/arquivo e status |
 | --- | --- | --- | --- | --- | --- |
-| | | AMB / FOLEY / SFX / VOX / SILÊNCIO | | | |
-
-Leitos de ambiente por espaço; prioridades de mix; silêncio dramático; continuidade sonora inicial/final; música somente quando apropriada e autorizada.
-
-## Plano de takes (quando for produzir)
-| ID / tempo | Ação e emoção | Câmera/luz/som | Entrada e saída |
-| --- | --- | --- | --- |
-| 01 | | | |
-
+| | | | | | |
+Leitos de ambiente, pausas motivadas, vozes/reação de pânico/esforço quando pertinentes, som de contato e perspectivas; sem zumbido sem origem. 
+## Plano de takes e preview (quando autorizado produzir)
+| ID/tempo | Ação, atuação e consequência a mostrar | Origem da câmera/lente/staging | Risco físico e teste | Entrada/saída |
+| --- | --- | --- | --- | --- |
+| | | | | |
 ## Estado final canônico
-Último acontecimento:
-Local e horário:
-Protagonista, objeto/equipamento:
-Câmera:
-Entidades e ambiente:
-Mistério a resolver (se houver):
-Referência para último frame e versão do render (no repo do filme):
-
-## QA
-[ ] Frase-assinatura na fita 1, mini-virada por cena, gancho e recompensa de cada fita, CTA falado e legendado em todas; som natural sem preencher cenas vazias
-[ ] Premissa original, gancho claro, cenas com função e conclusão/recompensa própria da fita
-[ ] Progressão de descoberta e emoção coerente com o arco; ritmo claro, sem condensar toda a história
-[ ] Mundo próprio e protagonista ativo, expressivo e equilibrado
-[ ] Fita com densidade dramática e duração suficiente, não passeio guiado; mudanças perceptíveis em cada cena
-[ ] Falas naturais, situacionais, com destinatário, gatilho, subtexto e interpretação; prontas para dublagem
-[ ] Identidade e atuação
-[ ] Câmera e junções
-[ ] Iluminação e leitura visual
-[ ] Ficha vocal, roteiro de voz, cue sheet, efeitos sincronizados, perspectiva, mixagem e continuidade; testes de áudio/voz/legendas (verificados ou pendentes)
-[ ] Recompensa e continuidade (se houver)
-[ ] Arquivos e dependências acessíveis (quando for produzir)
+Último evento, objetivo resolvido/não resolvido, pessoas e seus destinos/emoções, local/horário, objeto e posição, câmera, ambiente, pista, recompensa, último frame/versão.
+## Portões (PASS/FAIL/NOT TESTED + evidência e responsável)
+| Teste | Status / evidência / timestamp | Responsável |
+| --- | --- | --- |
+| Simulação editorial: onde, objetivo, por quê, obstáculo, decisão, consequência e final; citar beat/fala de cada resposta | | |
+| Gancho 1–3s, assinatura canônica, viradas legíveis, recompensa e CTA falado e legendado | | |
+| Ritmo/tempo de leitura, interação e atuação naturais, final e continuidade | | |
+| Animatic integral e teste cego sem sinopse (produção) | NOT TESTED | |
+| Clareza visual sem som/legendas (produção) | NOT TESTED | |
+| Física, contato, membro/objeto, trilho/portal/câmera quando aplicável; checar frame a frame e em velocidade real (produção) | NOT TESTED | |
+| Escuta real voz, efeitos por ação, mix, sincronismo, falas/reações, sem buzz sem causa (produção) | NOT TESTED | |
+| Revisão completa em velocidade real, versões e legendas (produção) | NOT TESTED | |
+Roteiro pode estar editorialmente aprovado com testes técnicos pendentes; vídeo não pode ser aprovado com P0 ou teste crítico NOT TESTED. Registrar correções localizadas e evidências antes/depois.
