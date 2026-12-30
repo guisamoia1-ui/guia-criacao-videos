@@ -9,13 +9,13 @@
 | JAR | 04 — Open Every Jar | ENTREGUE_QA_CLAUDE | relatorios/JAR-04.md |
 | TRAIN | 01 — The Last Train | ENTREGUE_QA_CLAUDE | exportada em EN e PT-BR; aguarda link autorizado e escuta |
 | TRAIN | 02 — Don't Get Off | ENTREGUE_QA_CLAUDE | 82,8 s, EN e PT-BR |
-| TRAIN | 03 — The Station Under the Sea | RENDERIZANDO | animatic conferido |
-| TRAIN | 04 — End of the Line | ANIMATIC_OK | animatic conferido; na fila do render |
-| TRAIN | 05 — Change the Track | ANIMATIC_OK | animatic inteiro conferido; aguarda vaga no render final |
+| TRAIN | 03 — The Station Under the Sea | ENTREGUE_QA_CLAUDE | 81,0 s, EN e PT-BR |
+| TRAIN | 04 — End of the Line | RENDERIZANDO | animatic conferido |
+| TRAIN | 05 — Change the Track | RENDERIZANDO | animatic conferido |
 | OCEAN | 01 — The Ocean in the Sky | PENDENTE | — |
 | OCEAN | 02 — The Missing Core | PENDENTE | — |
 | OCEAN | 03 — The Guardian Descends | PENDENTE | — |
 | OCEAN | 04 — The Choice | PENDENTE | — |
 | OCEAN | 05 — Let the Sky Breathe | PENDENTE | — |
 
-Último checkpoint (Claude, 30/12/2026, 01:55 BRT): 6 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+Último checkpoint (Claude, 30/12/2026, 02:05 BRT): 7 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
