@@ -26,7 +26,9 @@ Origem dos assets (jogo, cenário próprio, biblioteca): ver `ASSETS.md`
 | | | | |
 
 ## Arco da história e mapa das fitas
+Bíblia narrativa v0.3.0 (preencher a partir de templates/film.md da skill, neste projeto): história nua causal, regra e prova visual, objetivo e custo, escolhas e consequências, pistas/explicação/payoff, conclusão e estado final. Referência/versão da bíblia:
 Premissa, conflito central, transformação do protagonista, conclusão:
+Simulação editorial por fita e arco: objetivo/impedimento/decisão/consequência/desfecho com evidência de beat; teste cego real no animatic pendente.
 Planeje 3–4 fitas (vídeos) por história por padrão; cada fita contém cenas narrativas e recompensa própria.
 | Fita | Título / logline | Descoberta e mudança emocional | Recompensa / ligação à próxima | Situação | Arquivo |
 |---|---|---|---|---|---|
