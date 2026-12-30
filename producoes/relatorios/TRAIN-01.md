@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | ele já abre caindo contra a grade da varanda, com o trem correndo no céu |
-| Legibilidade 9:16 | PASS | legenda na área segura; nas folhas vistas não cobre rosto de quem fala |
+| Legibilidade 9:16 | PASS | legenda na área segura; em 30/12 a caixa de cada legenda foi cruzada com a boca visível em todos os quadros de fala: nenhuma cobre |
 | Microviradas | PASS | queda contra a grade, clarão que mostra o portal, maleta que cai, puxão de Mira, bilhete sem destino, chuva que sobe, bilhete furado, destino que apaga, voz do irmão, salto, trem que parte |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |

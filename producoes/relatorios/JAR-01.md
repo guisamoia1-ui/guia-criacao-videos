@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | tremor no primeiro quadro; o olho abre no céu a 1,05 s |
-| Legibilidade 9:16 | PASS | legenda na área segura, sem cobrir rosto nas folhas vistas |
+| Legibilidade 9:16 | PASS | legenda na área segura; em 30/12 a caixa de cada legenda foi cruzada com a boca visível em todos os quadros de fala: nenhuma cobre |
 | Microviradas | PASS | olho, carroça, arco, mão no céu, trinca, resposta das lanternas, dedo no vidro, sineta, pedra, tampa |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |

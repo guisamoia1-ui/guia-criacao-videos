@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | a rua partida passa rente ao corrimão e um pedaço quase leva o Explorador até 0:02 |
-| Legibilidade 9:16 | PASS | legenda na área segura; nas folhas vistas não cobre rosto de quem fala |
+| Legibilidade 9:16 | PASS | legenda na área segura; em 30/12 a caixa de cada legenda foi cruzada com a boca visível em todos os quadros de fala: só há toque em 3 quadros, a 0:13 |
 | Microviradas | PASS | rua de vultos, lista de nomes riscados, Condutor no passadiço, primeira puxada da alavanca, cartão que cai, porta arrombada, gancho do Condutor na alavanca, cartão no encaixe, amanhecer na metade do vidro, desvio à frente |
 | Ritmo | PASS | nenhuma pose parada passa de 6 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |

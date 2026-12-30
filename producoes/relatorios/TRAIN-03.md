@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | a porta do arquivo abre, o trem mergulha e joga os dois carro adentro, até 0:03 |
-| Legibilidade 9:16 | PASS | legenda na área segura; nas folhas vistas não cobre rosto de quem fala |
+| Legibilidade 9:16 | PASS | legenda na área segura; em 30/12 a caixa de cada legenda foi cruzada com a boca visível em todos os quadros de fala: nenhuma cobre |
 | Microviradas | PASS | mergulho, olho na janela, placa que recupera o nome, luzes que apagam a cada cartão, Condutor fecha as portas, grade que sobe, mordida que pega a grade, vigia que trinca, piso da cela que some, três cartões na trava |
 | Ritmo | PASS | nenhuma pose parada passa de 6 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |

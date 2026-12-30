@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | a bifurcação já está à frente e ele cai sobre a alavanca do engate até 0:02 |
-| Legibilidade 9:16 | PASS | legenda na área segura; nas folhas vistas não cobre rosto de quem fala |
+| Legibilidade 9:16 | PASS | legenda na área segura; em 30/12 a caixa de cada legenda foi cruzada com a boca visível em todos os quadros de fala: nenhuma cobre |
 | Microviradas | PASS | puxada que quase dá, engate que devolve o golpe, pino virado, Condutor no passadiço, portão fechado na cara dele, alavanca até o fim, céu que vira dourado, estação que ganha nome, Finn que respira, bilhete que volta a valer, alicate largado, carimbo recusado, apito que assusta |
 | Ritmo | PASS | nenhuma pose parada passa de 7 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |

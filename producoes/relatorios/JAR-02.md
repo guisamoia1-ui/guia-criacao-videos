@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | começa com a tampa já vedada, luz de emergência e o respiro se fechando |
-| Legibilidade 9:16 | PASS | legenda na área segura, sem cobrir rosto nas folhas vistas |
+| Legibilidade 9:16 | PASS | legenda na área segura; em 30/12 a caixa de cada legenda foi cruzada com a boca visível em todos os quadros de fala: só a última toca, por 3 quadros em inglês e 8 em português, quando ele se abaixa |
 | Microviradas | PASS | respiro fechando, água, criança presa, trava, sopro de ar, olho na saída, comporta, estante, etiqueta, mão sobre os frascos |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |

@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | a mão do Colecionador cai sobre a mesa no primeiro segundo |
-| Legibilidade 9:16 | PASS | legenda na área segura; nas folhas vistas não cobre rosto de quem fala |
+| Legibilidade 9:16 | PASS | legenda na área segura; em 30/12 a caixa de cada legenda foi cruzada com a boca visível em todos os quadros de fala: só há toque em 2 quadros, a 0:52 |
 | Microviradas | PASS | mão, frasco pequeno empurrado até a beira, encaixe vazio do 12, manivela, trava com a chave, prateleira que tomba, pino vermelho, primeira tampa aberta, moradores no vidro, manivela arrancada, cabo que puxa as tampas |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
