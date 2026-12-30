@@ -11,11 +11,11 @@
 | TRAIN | 02 — Don't Get Off | ENTREGUE_QA_CLAUDE | 82,8 s, EN e PT-BR |
 | TRAIN | 03 — The Station Under the Sea | ENTREGUE_QA_CLAUDE | 81,0 s, EN e PT-BR |
 | TRAIN | 04 — End of the Line | ENTREGUE_QA_CLAUDE | 80,8 s, EN e PT-BR |
-| TRAIN | 05 — Change the Track | RENDERIZANDO | animatic conferido |
+| TRAIN | 05 — Change the Track | ENTREGUE_QA_CLAUDE | 85,0 s, EN e PT-BR |
 | OCEAN | 01 — The Ocean in the Sky | RENDERIZANDO | render final em curso |
-| OCEAN | 02 — The Missing Core | PENDENTE | — |
-| OCEAN | 03 — The Guardian Descends | PENDENTE | — |
+| OCEAN | 02 — The Missing Core | RENDERIZANDO | fila de render |
+| OCEAN | 03 — The Guardian Descends | RENDERIZANDO | em render |
 | OCEAN | 04 — The Choice | PENDENTE | — |
 | OCEAN | 05 — Let the Sky Breathe | PENDENTE | — |
 
-Último checkpoint (Claude, 30/12/2026, 03:30 BRT): 8 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+Último checkpoint (Claude, 30/12/2026, 03:54 BRT): 9 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
