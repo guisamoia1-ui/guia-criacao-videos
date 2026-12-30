@@ -23,3 +23,24 @@
 Relatórios finais: [JAR-FINAL](relatorios/JAR-FINAL.md), [TRAIN-FINAL](relatorios/TRAIN-FINAL.md), [OCEAN-FINAL](relatorios/OCEAN-FINAL.md).
 
 Último checkpoint (Claude, 30/12/2026, 14:04 BRT): 0 de 14 fitas entregues e 14 bloqueadas pela revisão criativa. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+
+
+## V2 — nova execução autorizada (30/12/2026)
+As linhas acima preservam o status da V1, que permanece CREATIVE_QA_BLOCKED. Ordem ativa: [REEXECUCAO-V2](REEXECUCAO-V2.md). Roteiros V2 escritos; produção e testes ainda não executados por ChatGPT. Claude atualiza as linhas separadamente após trabalho real.
+
+| Filme | Fita V2 | Roteiro/estado | Relatório e EN/PT-BR |
+|---|---|---|---|
+| JAR | 01 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| JAR | 02 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| JAR | 03 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| JAR | 04 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| TRAIN | 01 | [V2](02-the-impossible-train/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| TRAIN | 02 | [V2](02-the-impossible-train/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| TRAIN | 03 | [V2](02-the-impossible-train/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| TRAIN | 04 | [V2](02-the-impossible-train/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| TRAIN | 05 | [V2](02-the-impossible-train/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| WORLD | 01 | [V2](03-the-world-above-us/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| WORLD | 02 | [V2](03-the-world-above-us/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| WORLD | 03 | [V2](03-the-world-above-us/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| WORLD | 04 | [V2](03-the-world-above-us/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| WORLD | 05 | [V2](03-the-world-above-us/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
