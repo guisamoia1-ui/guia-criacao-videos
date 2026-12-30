@@ -32,6 +32,7 @@ O Explorador chega sem entender o céu e, na fita 1, já trava com o corpo um ca
 ## Diferenças em relação à direção
 - PT-BR com dublagem em português, e não com a voz inglesa: pedido do proprietário para esta entrega. A imagem é a mesma; só o recorte da boca é refeito.
 - Identidade canônica do Explorador mantida no lugar do cabelo castanho da prancha.
+- A direção pede animatic corrido, com som, de todas as fitas antes do render. Neste filme só a fita 5 teve; as fitas 1 a 4 foram conferidas por prévia de cada tomada, e o ritmo com som só pôde ser medido no vídeo pronto.
 
 ## Revisão externa
 BLOQUEADO_PARA_REVISAO: os vídeos existem só na máquina de produção. Não há armazenamento autorizado para compartilhar um link; a decisão é do proprietário. As folhas de evidência estão em `folhas/`.
