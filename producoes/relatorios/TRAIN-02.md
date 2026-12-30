@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | Finn acena debaixo da placa do destino dele; a placa apaga e ele some, até 0:03 |
-| Legibilidade 9:16 | PASS | legenda na área segura; nas folhas vistas não cobre rosto de quem fala |
+| Legibilidade 9:16 | PASS | legenda na área segura. Conferência refeita em 30/12: na chamada final a ponta da legenda encosta no queixo dele, sem cobrir boca nem olhos |
 | Microviradas | PASS | placa que apaga, gota que sobe pela mão, piso que some, relógios, alavanca, trem que volta, bilhete mordido, canto rasgado, salto, estação que se desfaz, arquivo, Condutor no corredor |
 | Ritmo | PASS | a espera mais longa é a da alavanca, 6 s com luz, piso e relógio mudando ao fundo |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |

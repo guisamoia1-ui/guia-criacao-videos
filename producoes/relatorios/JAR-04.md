@@ -22,7 +22,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | os cabos esticam e travam sobre os dois já no primeiro segundo, com fumaça e estalo |
-| Legibilidade 9:16 | PASS | legenda na área segura; nas folhas vistas não cobre rosto de quem fala |
+| Legibilidade 9:16 | PASS | legenda na área segura. Conferência refeita em 30/12: na fala do colecionador (0:36) ela fica sobre o queixo dele, sem cobrir boca nem olhos |
 | Microviradas | PASS | trava, rampa livre para a fuga, mãe batendo no vidro, mola sob tensão, câmera no suporte, batidas sincronizadas, cabo no pino, puxão do gigante, tampas em sequência, 07 largado, ponte, corda, abraço, tampa que corta a volta, mão que não passa, jardim, abraço de despedida |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
