@@ -1,5 +1,7 @@
 # OCEAN-01 / The World Above Us, fita 1: The Ocean in the Sky
 
+> **Aviso de 30/12/2026: CREATIVE_QA_BLOCKED.** Os PASS de contato, colisão, câmera, atuação e efeitos abaixo não tinham teste que os sustentasse. Vale o [diagnóstico de 30/12](DIAGNOSTICO-CLAUDE-2026-12-30.md). O texto original foi mantido como histórico.
+
 **Estado:** ENTREGUE_QA_CLAUDE · **Data:** 30/12/2026 08:21 (BRT) · **Commit de direção:** `178bc2e` · **Versão:** V1 · **Duração:** 85.80 s
 
 ## Vídeo EN

@@ -1,5 +1,7 @@
 # THE CITY IN THE JAR: relatório final do filme
 
+> **Aviso de 30/12/2026: CREATIVE_QA_BLOCKED.** Os PASS de contato, colisão, câmera, atuação e efeitos abaixo não tinham teste que os sustentasse. Vale o [diagnóstico de 30/12](DIAGNOSTICO-CLAUDE-2026-12-30.md). O texto original foi mantido como histórico.
+
 Estado: ENTREGUE_QA_CLAUDE nas quatro fitas, entregues em 29/12/2026; este resumo é de 30/12. Direção: commit 178bc2e. Falta a revisão do ChatGPT.
 
 | Fita | Duração | O que muda na história | Relatório |

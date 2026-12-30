@@ -1,23 +1,25 @@
 # STATUS — slate 01
-**Planejado em 29/12/2026; nenhuma fita nova renderizada por ChatGPT.** Claude: atualizar depois da execução real. Estados: PENDENTE | ANIMATIC_OK | RENDERIZANDO | QA_FALHOU | BLOQUEADO | ENTREGUE_QA_CLAUDE | REVISADO_CHATGPT. Nunca marcar ENTREGUE se falta uma versão, áudio, CTA ou QA. REVISADO_CHATGPT só após revisão efetiva, não pelo Claude.
+**Planejado em 29/12/2026; nenhuma fita nova renderizada por ChatGPT.** Claude: atualizar depois da execução real. Estados: PENDENTE | ANIMATIC_OK | RENDERIZANDO | QA_FALHOU | BLOQUEADO | ENTREGUE_QA_CLAUDE | CREATIVE_QA_BLOCKED | REVISADO_CHATGPT. Nunca marcar ENTREGUE se falta uma versão, áudio, CTA ou QA. REVISADO_CHATGPT só após revisão efetiva, não pelo Claude.
+
+**Bloqueio em 30/12/2026:** a revisão audiovisual reprovou as 14 fitas para publicação. Conclusões e plano: [DIAGNOSTICO-CLAUDE-2026-12-30](relatorios/DIAGNOSTICO-CLAUDE-2026-12-30.md) e [OCORRENCIAS-2026-12-30](relatorios/OCORRENCIAS-2026-12-30.md). Nenhuma fita foi renderizada de novo nem apagada. Falha ou NÃO TESTADO em critério crítico mantém CREATIVE_QA_BLOCKED.
 
 | Filme | Fita | Estado | Relatório / EN / PT-BR |
 |---|---|---|---|
-| JAR | 01 — The Eye in the Sky | ENTREGUE_QA_CLAUDE | [JAR-01](relatorios/JAR-01.md); 79,4 s; EN e PT-BR |
-| JAR | 02 — No Air | ENTREGUE_QA_CLAUDE | [JAR-02](relatorios/JAR-02.md); 82,2 s; EN e PT-BR |
-| JAR | 03 — The Collector | ENTREGUE_QA_CLAUDE | [JAR-03](relatorios/JAR-03.md); 84,4 s; EN e PT-BR |
-| JAR | 04 — Open Every Jar | ENTREGUE_QA_CLAUDE | [JAR-04](relatorios/JAR-04.md); 87,0 s; EN e PT-BR |
-| TRAIN | 01 — The Last Train | ENTREGUE_QA_CLAUDE | [TRAIN-01](relatorios/TRAIN-01.md); 79,4 s; EN e PT-BR |
-| TRAIN | 02 — Don't Get Off | ENTREGUE_QA_CLAUDE | [TRAIN-02](relatorios/TRAIN-02.md); 82,8 s; EN e PT-BR; reexportada em 30/12 (câmera corrigida em dois trechos) |
-| TRAIN | 03 — The Station Under the Sea | ENTREGUE_QA_CLAUDE | [TRAIN-03](relatorios/TRAIN-03.md); 81,0 s; EN e PT-BR |
-| TRAIN | 04 — End of the Line | ENTREGUE_QA_CLAUDE | [TRAIN-04](relatorios/TRAIN-04.md); 80,8 s; EN e PT-BR |
-| TRAIN | 05 — Change the Track | ENTREGUE_QA_CLAUDE | [TRAIN-05](relatorios/TRAIN-05.md); 85,0 s; EN e PT-BR |
-| OCEAN | 01 — The Ocean in the Sky | ENTREGUE_QA_CLAUDE | [OCEAN-01](relatorios/OCEAN-01.md); 85,8 s; EN e PT-BR |
-| OCEAN | 02 — The Missing Core | ENTREGUE_QA_CLAUDE | [OCEAN-02](relatorios/OCEAN-02.md); 83,8 s; EN e PT-BR |
-| OCEAN | 03 — The Guardian Descends | ENTREGUE_QA_CLAUDE | [OCEAN-03](relatorios/OCEAN-03.md); 82,0 s; EN e PT-BR |
-| OCEAN | 04 — The Choice | ENTREGUE_QA_CLAUDE | [OCEAN-04](relatorios/OCEAN-04.md); 83,8 s; EN e PT-BR |
-| OCEAN | 05 — Let the Sky Breathe | ENTREGUE_QA_CLAUDE | [OCEAN-05](relatorios/OCEAN-05.md); 85,0 s; EN e PT-BR |
+| JAR | 01 — The Eye in the Sky | CREATIVE_QA_BLOCKED | [JAR-01](relatorios/JAR-01.md); 79,4 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| JAR | 02 — No Air | CREATIVE_QA_BLOCKED | [JAR-02](relatorios/JAR-02.md); 82,2 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| JAR | 03 — The Collector | CREATIVE_QA_BLOCKED | [JAR-03](relatorios/JAR-03.md); 84,4 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| JAR | 04 — Open Every Jar | CREATIVE_QA_BLOCKED | [JAR-04](relatorios/JAR-04.md); 87,0 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| TRAIN | 01 — The Last Train | CREATIVE_QA_BLOCKED | [TRAIN-01](relatorios/TRAIN-01.md); 79,4 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| TRAIN | 02 — Don't Get Off | CREATIVE_QA_BLOCKED | [TRAIN-02](relatorios/TRAIN-02.md); 82,8 s; EN e PT-BR; reexportada em 30/12 (câmera corrigida em dois trechos); ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| TRAIN | 03 — The Station Under the Sea | CREATIVE_QA_BLOCKED | [TRAIN-03](relatorios/TRAIN-03.md); 81,0 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| TRAIN | 04 — End of the Line | CREATIVE_QA_BLOCKED | [TRAIN-04](relatorios/TRAIN-04.md); 80,8 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| TRAIN | 05 — Change the Track | CREATIVE_QA_BLOCKED | [TRAIN-05](relatorios/TRAIN-05.md); 85,0 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| OCEAN | 01 — The Ocean in the Sky | CREATIVE_QA_BLOCKED | [OCEAN-01](relatorios/OCEAN-01.md); 85,8 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| OCEAN | 02 — The Missing Core | CREATIVE_QA_BLOCKED | [OCEAN-02](relatorios/OCEAN-02.md); 83,8 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| OCEAN | 03 — The Guardian Descends | CREATIVE_QA_BLOCKED | [OCEAN-03](relatorios/OCEAN-03.md); 82,0 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| OCEAN | 04 — The Choice | CREATIVE_QA_BLOCKED | [OCEAN-04](relatorios/OCEAN-04.md); 83,8 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
+| OCEAN | 05 — Let the Sky Breathe | CREATIVE_QA_BLOCKED | [OCEAN-05](relatorios/OCEAN-05.md); 85,0 s; EN e PT-BR; ENTREGUE_QA_CLAUDE até 30/12, bloqueada pela [revisão](relatorios/REVISAO-AUDIOVISUAL-2026-12-30.md) |
 
 Relatórios finais: [JAR-FINAL](relatorios/JAR-FINAL.md), [TRAIN-FINAL](relatorios/TRAIN-FINAL.md), [OCEAN-FINAL](relatorios/OCEAN-FINAL.md).
 
-Último checkpoint (Claude, 30/12/2026, 09:40 BRT): 14 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+Último checkpoint (Claude, 30/12/2026, 14:04 BRT): 0 de 14 fitas entregues e 14 bloqueadas pela revisão criativa. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.

@@ -1,5 +1,7 @@
 # TRAIN-02 / The Impossible Train, fita 2: Don't Get Off
 
+> **Aviso de 30/12/2026: CREATIVE_QA_BLOCKED.** Os PASS de contato, colisão, câmera, atuação e efeitos abaixo não tinham teste que os sustentasse. Vale o [diagnóstico de 30/12](DIAGNOSTICO-CLAUDE-2026-12-30.md). O texto original foi mantido como histórico.
+
 **Estado:** ENTREGUE_QA_CLAUDE · **Data:** 30/12/2026 09:26 (BRT) · **Commit de direção:** `178bc2e` · **Versão:** V1.1 (substitui a V1: dois trechos de câmera refeitos) · **Duração:** 82.80 s
 
 ## Vídeo EN

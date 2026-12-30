@@ -1,5 +1,7 @@
 # JAR-03 / The Collector
 
+> **Aviso de 30/12/2026: CREATIVE_QA_BLOCKED.** Os PASS de contato, colisão, câmera, atuação e efeitos abaixo não tinham teste que os sustentasse. Vale o [diagnóstico de 30/12](DIAGNOSTICO-CLAUDE-2026-12-30.md). O texto original foi mantido como histórico.
+
 **Estado:** ENTREGUE_QA_CLAUDE · **Data:** 29/12/2026 21:58 (BRT) · **Commit de direção:** `178bc2e` · **Versão:** V1, com 92 quadros refeitos na tomada 1 · **Duração:** 84.40 s
 
 ## Vídeo EN
