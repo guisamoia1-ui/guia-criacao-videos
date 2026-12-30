@@ -10,7 +10,7 @@ erros, avisos = [], []
 obrigatorios = ["CLAUDE.md", "README.md", "CHANGELOG.md", ".gitignore",
                 ".claude/skills/vhs-story-engine/SKILL.md",
                 *[f".claude/skills/vhs-story-engine/references/{n}.md" for n in ("production", "visual-recipes", "knowledge-policy", "pilot-evidence", "story-development", "audio-direction")],
-                *[f".claude/skills/vhs-story-engine/templates/{n}.md" for n in ("episode", "technique", "audit-prompt")],
+                *[f".claude/skills/vhs-story-engine/templates/{n}.md" for n in ("film", "episode", "technique", "audit-prompt")],
                 "estudio/CLAUDE-estudio.md", "estudio/modelo-producao/PRODUCAO.md", "estudio/modelo-producao/ASSETS.md"]
 for r in obrigatorios:
     if not (RAIZ / r).is_file():
