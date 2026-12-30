@@ -42,3 +42,7 @@ O proprietário conversa com ChatGPT; Claude lê os roteiros aqui e entrega rela
 
 ## Direção universal 0.3.0 — reformulação dos roteiros
 Para novos filmes e revisões autorizadas, leia [story-development.md](../.claude/skills/vhs-story-engine/references/story-development.md), [film.md](../.claude/skills/vhs-story-engine/templates/film.md) e [episode.md](../.claude/skills/vhs-story-engine/templates/episode.md). História nua e desfecho primeiro, causalidade e prova visual por beat, só então produção. Este adendo não reabre a slate anterior: seus 14 vídeos permanecem preservados e bloqueados para publicação; nenhuma reexecução em massa sem autorização.
+
+
+## Ordem ativa — reexecução V2 autorizada em 30/12/2026
+O proprietário autorizou expressamente refazer as mesmas três histórias. [REEXECUCAO-V2.md](REEXECUCAO-V2.md) é vinculante, seus três roteiros V2 substituem os roteiros V1 **para execução**. Isto revoga somente a proibição de reexecutar sem autorização para esta rodada específica; preserva V1 e bloqueio de publicação, todos os portões de qualidade, escuta/visualização reais e revisão de prévia por filme. Iniciar JAR, depois TRAIN e WORLD; autorização cobre produção das 14 novas fitas com 28 variantes de legenda, condicionada aos testes. Não iniciar filmes novos, apagar resultados, pular QA ou promover técnica não validada. A execução é responsabilidade do Claude; ChatGPT não realizou render.
