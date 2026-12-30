@@ -1,6 +1,6 @@
 # Guia de Criação de Vídeos — VHS Story Engine
 
-Versão 0.2.6. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
+Versão 0.3.0. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
 
 **Este repositório é um guia com uma central de produção editorial autorizada.** Não contém os modelos, os renders, os scripts originais do piloto ou uma implementação técnica já comprovada. As receitas iniciais têm evidência visual em prévias do PLUNGE; falta extrair do ambiente do Claude as implementações e testar sua portabilidade.
 
@@ -40,6 +40,7 @@ Documentação: https://code.claude.com/docs/en/skills e https://code.claude.com
 | references/visual-recipes.md | Receitas visuais candidatas e como aceitá-las |
 | references/knowledge-policy.md | Critérios de admissão e revisão |
 | references/pilot-evidence.md | Evidências iniciais do PLUNGE; não carregar por padrão |
+| templates/film.md | Bíblia causal do filme inteiro, regras demonstradas, personagens, pistas/payoff e mapa das fitas |
 | templates/episode.md | Briefing, roteiro de cenas completas, falas para dublagem, takes e continuidade |
 | templates/technique.md | Ficha de uma técnica reproduzível |
 | templates/audit-prompt.md | Prompt para extrair do Claude a implementação real |
@@ -60,7 +61,7 @@ Os caminhos references/ e templates/ desta tabela são relativos à pasta da ski
 
 ```text
 /vhs-story-engine
-Consulte references/story-development.md. Desenvolva esta ideia em uma história original VHS/VLOG com 3–4 fitas/vídeos (mínimo de 3 por padrão), gancho por fita, mundo marcante, explorador ativo e evolução emocional. Planeje o arco completo, normalmente 3–4 cenas por fita, falas naturais dirigidas para ElevenLabs, ficha vocal, mapa de efeitos/ambientes/silêncios e recompensas próprias; não renderize ainda.
+Aplique story-development.md v0.3.0 e templates/film.md + episode.md: escreva história nua causal e final primeiro, bíblia/mundo/personagens, mapa de 3–4 fitas (mínimo 3 por padrão), depois cenas com beats, ação/reação/efeito, falas literais e direção visual/sonora. Demonstre compreensão sem sinopse, payoff e CTA de cada fita; identifique riscos físicos e testes pendentes. Não renderize ainda.
 Ideia/referência: [texto]
 Idioma e tom: [se definidos]
 ```
