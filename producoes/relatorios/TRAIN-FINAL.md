@@ -22,7 +22,7 @@ Mira procura o irmão; o Explorador só quer descer. Ele salta do trem com ela n
 ## Resultado do QA
 | Item | Resultado |
 |---|---|
-| Imagem decodifica inteira, sem quadro preto, congelado ou sem textura | PASS nas cinco |
+| Imagem decodifica inteira, sem quadro preto fora do corte final, congelado ou sem textura | PASS nas cinco; a fita 2 tinha um quadro preto e foi refeita em 30/12 |
 | Folhas densas do vídeo final em inglês, e folha em português, vistas | PASS nas cinco |
 | Legendas EN e PT-BR queimadas, SRT e VTT | PASS nas cinco |
 | Volume e pico medidos no arquivo exportado | PASS nas cinco |

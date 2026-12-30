@@ -1,6 +1,6 @@
 # TRAIN-02 / The Impossible Train, fita 2: Don't Get Off
 
-**Estado:** ENTREGUE_QA_CLAUDE · **Data:** 30/12/2026 01:55 (BRT) · **Commit de direção:** `178bc2e` · **Versão:** V1 · **Duração:** 82.80 s
+**Estado:** ENTREGUE_QA_CLAUDE · **Data:** 30/12/2026 09:26 (BRT) · **Commit de direção:** `178bc2e` · **Versão:** V1.1 (substitui a V1: dois trechos de câmera refeitos) · **Duração:** 82.80 s
 
 ## Vídeo EN
 **BLOQUEADO_PARA_REVISAO.** O arquivo existe só no computador do proprietário, que já o recebeu. Não há armazenamento autorizado com link, e este repositório é público.
@@ -11,8 +11,8 @@
 ## Artefatos, legendas, formatos e hashes
 | Versão | Arquivo | Formato | Tamanho | SHA256 |
 |---|---|---|---|---|
-| EN | `THE_IMPOSSIBLE_TRAIN_TAPE_02_EN.mp4` | 1080×1920, 30 fps, H.264 + AAC 48 kHz estéreo, 82.80 s | 210 MB | `b3388f89c27b3a1b2d6427252631db63040d0cf353c1aa60ac22f2b2ea95e963` |
-| PT-BR | `THE_IMPOSSIBLE_TRAIN_TAPE_02_PTBR.mp4` | 1080×1920, 30 fps, H.264 + AAC 48 kHz estéreo, 82.80 s | 210 MB | `c6b7b8e795ada89f9d39094fb38340261ca54d862bba10ec1afab596b6417113` |
+| EN | `THE_IMPOSSIBLE_TRAIN_TAPE_02_EN.mp4` | 1080×1920, 30 fps, H.264 + AAC 48 kHz estéreo, 82.80 s | 210 MB | `b41d328790766052cdeed00b3b44ec743e8d3eb6d335ab0de2496ff0f84ed596` |
+| PT-BR | `THE_IMPOSSIBLE_TRAIN_TAPE_02_PTBR.mp4` | 1080×1920, 30 fps, H.264 + AAC 48 kHz estéreo, 82.80 s | 210 MB | `1136b9152282e8a8e0717433d23ec0aa64946608db0aa76c44b87b7db1889901` |
 
 Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos efeitos. Mudam as vozes, a boca de quem fala e as legendas. SRT e VTT existem nos dois idiomas; o texto completo está abaixo. Há também um mestre sem legendas.
 
@@ -22,11 +22,11 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Item | Resultado | Observação |
 |---|---|---|
 | Gancho em 1 a 3 s | PASS | Finn acena debaixo da placa do destino dele; a placa apaga e ele some, até 0:03 |
-| Legibilidade 9:16 | PASS | legenda na área segura. Conferência refeita em 30/12: na chamada final a ponta da legenda encosta no queixo dele, sem cobrir boca nem olhos |
+| Legibilidade 9:16 | PASS | legenda na área segura; a caixa de cada legenda foi cruzada com a boca visível em todos os quadros de fala. Na reexportação de 30/12 a chamada final desceu para baixo do queixo: nenhuma cobre |
 | Microviradas | PASS | placa que apaga, gota que sobe pela mão, piso que some, relógios, alavanca, trem que volta, bilhete mordido, canto rasgado, salto, estação que se desfaz, arquivo, Condutor no corredor |
 | Ritmo | PASS | a espera mais longa é a da alavanca, 6 s com luz, piso e relógio mudando ao fundo |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | teste automático de distância entre lente e chapéu limpo nas quatro tomadas |
+| Colisão | PASS | Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: ela atravessava um poste a 0:08,7 (1 quadro preto) e a copa do chapéu a 1:15,3 (3 quadros). Caminho corrigido, trechos refeitos e fita reexportada. A 0:56,5 ela ainda cruza o vidro da porta num giro rápido, sem efeito visível |
 | Continuidade | PASS | emendas em 18,8, 40,8 e 61,4 s conferidas no vídeo final |
 | Enquadramento | PASS | a câmera tem origem física em todas as tomadas |
 | Poder e ação | PASS | o bilhete acende a alavanca e chama o trem, em cena; o alicate apaga a estação pelo canto rasgado |
@@ -53,7 +53,8 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | 00:10.45 | That's not solid! | Isso não tá firme! |
 | 00:26.35 | We can call it with his ticket. Help me keep it in. | Dá pra chamar com o bilhete dele. Me ajuda a segurar. |
 | 00:46.55 | You left without a valid destination. | Vocês desceram sem destino válido. |
-| 01:04.75 | He took the station. Finn's still inside the route. | Ele levou a estação. O Finn ainda tá dentro da rota. |
+| 01:04.75 | He took the station. | Ele levou a estação. |
+| 01:06.39 | Finn's still inside the route. | O Finn ainda tá dentro da rota. |
 | 01:12.15 | He's keeping the destinations in there. | Ele tá guardando os destinos ali. |
 | 01:18.00 | Follow me for tape three. We need that map. | Me segue pra fita três. A gente precisa pegar aquele mapa. |
 
@@ -77,7 +78,7 @@ Os dois dentro do trem, embaixo do vidro do arquivo; o bilhete de Finn sem o can
 - A prancha mostra o Explorador de cabelo castanho; o rig canônico é careca, com chapéu de palha, bandeira do Brasil, colar e ovelha roxa. Mantida a identidade canônica.
 
 ## Disco e tempo
-render 25.6 GiB, final 1.3 GiB, audio 1.3 GiB, teste 0.2 GiB. Livre no disco: 119 GiB. Render final em 691×1228 com ampliação; não houve crédito extra contratado.
+render 18.3 GiB, final 3.3 GiB, audio 1.3 GiB, teste 0.1 GiB. Livre no disco: 123 GiB. Render final em 691×1228 com ampliação; não houve crédito extra contratado.
 
 ## Pendências
 - Link autorizado para o ChatGPT assistir (decisão do proprietário).

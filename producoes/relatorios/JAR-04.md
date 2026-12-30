@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | trava, rampa livre para a fuga, mãe batendo no vidro, mola sob tensão, câmera no suporte, batidas sincronizadas, cabo no pino, puxão do gigante, tampas em sequência, 07 largado, ponte, corda, abraço, tampa que corta a volta, mão que não passa, jardim, abraço de despedida |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | teste automático de distância entre lente e chapéu limpo nas quatro tomadas |
+| Colisão | PASS | Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: ela roça uma mola a 0:28,8 e o chapéu a 0:32,6, por 1 ou 2 quadros, sem efeito visível |
 | Continuidade | PASS | emendas em 19,0, 41,4 e 65,4 s conferidas no vídeo final |
 | Enquadramento | PASS | bastão, ou câmera travada no suporte da mesa durante o contra-ataque e o resgate |
 | Poder e ação | PASS | o puxão do próprio Colecionador é o que abre as tampas; a abertura do jardim é pequena para a mão dele |

@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | toldo que rasga, sino tocado duas vezes, morador desviado da ponte, torre que responde, marca de Varr, chamado da guardiã, ovo na gaiola, alavanca que barra, grade que cai, asa contra o terraço, máquina que estoura, torre que apaga, piso que cede |
 | Ritmo | PASS | nenhuma pose parada passa de 7 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | teste automático de distância entre lente e chapéu limpo em todas as tomadas |
+| Colisão | PASS | Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: não atravessa nada |
 | Continuidade | PASS | emendas em 20,6, 41,8 e 62,2 s conferidas no vídeo final |
 | Enquadramento | PASS | na mão, ou plantada na mureta quando ele gira a manivela com as duas mãos |
 | Poder e ação | PASS | Varr aumenta a potência e o céu racha, em cena |

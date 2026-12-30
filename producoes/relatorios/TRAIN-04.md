@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | rua de vultos, lista de nomes riscados, Condutor no passadiço, primeira puxada da alavanca, cartão que cai, porta arrombada, gancho do Condutor na alavanca, cartão no encaixe, amanhecer na metade do vidro, desvio à frente |
 | Ritmo | PASS | nenhuma pose parada passa de 6 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | teste automático de distância entre lente e chapéu limpo nas quatro tomadas |
+| Colisão | PASS | Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: não atravessa nada |
 | Continuidade | PASS | emendas em 18,6, 39,4 e 57,2 s conferidas no vídeo final |
 | Enquadramento | PASS | a câmera tem origem física em todas as tomadas; apoiada no painel quando ele usa as duas mãos |
 | Poder e ação | PASS | a alavanca disputada muda o céu à frente antes de qualquer explicação |

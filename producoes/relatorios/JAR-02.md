@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | respiro fechando, água, criança presa, trava, sopro de ar, olho na saída, comporta, estante, etiqueta, mão sobre os frascos |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | a lente atravessava a aba do chapéu aos 39,9 s; caminho corrigido e trecho refeito |
+| Colisão | PASS | a lente atravessava a aba do chapéu aos 39,9 s; caminho corrigido e trecho refeito. Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: a 0:18,0 ela roça o chapéu e por 2 quadros ele tapa parte da imagem, em cena escura; não refeito |
 | Continuidade | PASS | emendas em 18,4, 41,8 e 60,4 s conferidas |
 | Enquadramento | PASS | bastão, ou câmera apoiada quando ele precisa das duas mãos |
 | Poder e ação | PASS | o gigante age pelo olho na saída e pela mão sobre os frascos |

@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | puxada que quase dá, engate que devolve o golpe, pino virado, Condutor no passadiço, portão fechado na cara dele, alavanca até o fim, céu que vira dourado, estação que ganha nome, Finn que respira, bilhete que volta a valer, alicate largado, carimbo recusado, apito que assusta |
 | Ritmo | PASS | nenhuma pose parada passa de 7 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | teste automático de distância entre lente e chapéu limpo nas quatro tomadas |
+| Colisão | PASS | Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: não atravessa nada |
 | Continuidade | PASS | emendas em 19,0, 41,2 e 63,6 s conferidas no vídeo final |
 | Enquadramento | PASS | a câmera tem origem física em todas as tomadas; presa à caldeira quando ele usa as duas mãos |
 | Poder e ação | PASS | a alavanca vira o trilho e o céu; as consequências aparecem nas estações |

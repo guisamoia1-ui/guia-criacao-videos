@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | gota, baleia, sardinha que despenca, gotas que sobem, medidor que cai, âncora que falha, carrinho em disparada, encaixe vazio, marca de cobre, sombra da guardiã, primeiro rasgo |
 | Ritmo | PASS | nenhuma pose parada passa de 7 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | teste automático de distância entre lente e chapéu limpo em todas as tomadas |
+| Colisão | PASS | Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: não atravessa nada |
 | Continuidade | PASS | emendas em 19,6, 41,0, 52,4 e 67,0 s conferidas no vídeo final |
 | Enquadramento | PASS | câmera sempre na mão do Explorador |
 | Poder e ação | PASS | a âncora que falha muda o trajeto da baleia e depois abre o rasgo |

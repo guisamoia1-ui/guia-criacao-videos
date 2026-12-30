@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | olho, carroça, arco, mão no céu, trinca, resposta das lanternas, dedo no vidro, sineta, pedra, tampa |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | a lente atravessava a aba do chapéu entre 28 e 34 s; caminho corrigido e trecho refeito |
+| Colisão | PASS | a lente atravessava a aba do chapéu entre 28 e 34 s; caminho corrigido e trecho refeito. Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: a 0:27,7 ela roça o chapéu por 3 quadros, com a aba em primeiro plano e sem quadro preto; não refeito |
 | Continuidade | PASS | emendas em 18,0, 38,6 e 59,0 s conferidas |
 | Enquadramento | PASS | câmera sempre no bastão |
 | Poder e ação | PASS | o gigante age pelo olho, pelo dedo e pela tampa |

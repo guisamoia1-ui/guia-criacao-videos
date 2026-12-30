@@ -8,7 +8,7 @@
 | JAR | 03 — The Collector | ENTREGUE_QA_CLAUDE | EN e PT-BR entregues ao proprietário; 84,4 s; vídeo sem link autorizado |
 | JAR | 04 — Open Every Jar | ENTREGUE_QA_CLAUDE | relatorios/JAR-04.md |
 | TRAIN | 01 — The Last Train | ENTREGUE_QA_CLAUDE | exportada em EN e PT-BR; aguarda link autorizado e escuta |
-| TRAIN | 02 — Don't Get Off | ENTREGUE_QA_CLAUDE | 82,8 s, EN e PT-BR |
+| TRAIN | 02 — Don't Get Off | ENTREGUE_QA_CLAUDE | 82,8 s, EN e PT-BR; reexportada em 30/12 (câmera atravessava um poste e o chapéu) |
 | TRAIN | 03 — The Station Under the Sea | ENTREGUE_QA_CLAUDE | 81,0 s, EN e PT-BR |
 | TRAIN | 04 — End of the Line | ENTREGUE_QA_CLAUDE | 80,8 s, EN e PT-BR |
 | TRAIN | 05 — Change the Track | ENTREGUE_QA_CLAUDE | 85,0 s, EN e PT-BR |
@@ -18,4 +18,4 @@
 | OCEAN | 04 — The Choice | RENDERIZANDO | render final em curso |
 | OCEAN | 05 — Let the Sky Breathe | RENDERIZANDO | render final em curso |
 
-Último checkpoint (Claude, 30/12/2026, 08:21 BRT): 12 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+Último checkpoint (Claude, 30/12/2026, 09:26 BRT): 12 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.

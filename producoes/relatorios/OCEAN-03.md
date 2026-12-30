@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | asa, telhas, moradora puxada, rosto da guardiã, choque que a faz recuar, caderno, barra na grade, ovo que pulsa com ela, trava de novo, energia cortada, núcleo fora, onda que leva Varr, tubo que segura a grade, laje que cai, Varr pendurado |
 | Ritmo | PASS | nenhuma pose parada passa de 7 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | a única aproximação acusada é a câmera presa à alça do peito, de 0:53,4 a 0:53,9; os quadros foram vistos e nada tapa a imagem |
+| Colisão | PASS | a única aproximação acusada é a câmera presa à alça do peito, de 0:53,4 a 0:53,9; os quadros foram vistos e nada tapa a imagem. Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: só a asa que bate nela a 0:00,6 e as mãos que a prendem, os dois previstos na cena; e um toque no chapéu a 0:51,2, por 1 quadro, sem efeito visível |
 | Continuidade | PASS | emendas em 19,8, 40,6 e 60,8 s conferidas no vídeo final |
 | Enquadramento | PASS | na mão, ou presa à alça do peito quando os dois erguem a grade |
 | Poder e ação | PASS | a guardiã age com asa, corpo e canto; recua quando a máquina a fere |

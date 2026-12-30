@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | mão, frasco pequeno empurrado até a beira, encaixe vazio do 12, manivela, trava com a chave, prateleira que tomba, pino vermelho, primeira tampa aberta, moradores no vidro, manivela arrancada, cabo que puxa as tampas |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | a lente cruzava a aba do chapéu a 2,0 s; caminho corrigido e trecho refeito |
+| Colisão | PASS | a lente cruzava a aba do chapéu a 2,0 s; caminho corrigido e trecho refeito. Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: não atravessa nada |
 | Continuidade | PASS | emendas em 18,4, 39,0 e 62,4 s conferidas no vídeo final |
 | Enquadramento | PASS | bastão, ou câmera plantada na mesa quando os dois giram a manivela |
 | Poder e ação | PASS | o gigante age com a mão, o dedo que empurra o frasco e a manivela arrancada |

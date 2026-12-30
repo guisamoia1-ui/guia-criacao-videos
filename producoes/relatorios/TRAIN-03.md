@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | mergulho, olho na janela, placa que recupera o nome, luzes que apagam a cada cartão, Condutor fecha as portas, grade que sobe, mordida que pega a grade, vigia que trinca, piso da cela que some, três cartões na trava |
 | Ritmo | PASS | nenhuma pose parada passa de 6 s sem mudança em cena |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | teste automático de distância entre lente e chapéu limpo nas quatro tomadas |
+| Colisão | PASS | Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: não atravessa nada |
 | Continuidade | PASS | emendas em 15,0, 36,2 e 58,4 s conferidas no vídeo final |
 | Enquadramento | PASS | a câmera tem origem física em todas as tomadas |
 | Poder e ação | PASS | a regra dos cartões aparece em cena antes de custar o piso de Finn |

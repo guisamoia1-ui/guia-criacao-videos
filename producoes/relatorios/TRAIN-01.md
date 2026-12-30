@@ -26,7 +26,7 @@ Um só render 3D serve às duas versões: mesma montagem, mesmos cortes, mesmos 
 | Microviradas | PASS | queda contra a grade, clarão que mostra o portal, maleta que cai, puxão de Mira, bilhete sem destino, chuva que sobe, bilhete furado, destino que apaga, voz do irmão, salto, trem que parte |
 | Ritmo | PASS | nenhuma ação parada por mais de 8 s no plano de tomadas |
 | Anatomia e IK | PASS | contatos por cinemática inversa, conferidos nas folhas |
-| Colisão | PASS | teste automático de distância entre lente e chapéu limpo nas quatro tomadas |
+| Colisão | PASS | Em 30/12 um teste novo seguiu a câmera quadro a quadro dentro da cena: não atravessa nada |
 | Continuidade | PASS | emendas em 18,0, 37,4 e 58,8 s conferidas no vídeo final |
 | Enquadramento | PASS | bastão na mão do Explorador do começo ao fim |
 | Poder e ação | PASS | o furo no bilhete apaga a placa e a lembrança do passageiro, em cena |
