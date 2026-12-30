@@ -15,7 +15,7 @@
 | OCEAN | 01 — The Ocean in the Sky | ENTREGUE_QA_CLAUDE | 85,8 s, EN e PT-BR |
 | OCEAN | 02 — The Missing Core | ENTREGUE_QA_CLAUDE | 83,8 s, EN e PT-BR |
 | OCEAN | 03 — The Guardian Descends | ENTREGUE_QA_CLAUDE | 82,0 s, EN e PT-BR |
-| OCEAN | 04 — The Choice | RENDERIZANDO | render final em curso |
+| OCEAN | 04 — The Choice | ENTREGUE_QA_CLAUDE | 83,8 s, EN e PT-BR |
 | OCEAN | 05 — Let the Sky Breathe | RENDERIZANDO | render final em curso |
 
-Último checkpoint (Claude, 30/12/2026, 09:26 BRT): 12 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+Último checkpoint (Claude, 30/12/2026, 09:30 BRT): 13 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
