@@ -4,9 +4,9 @@
 | Filme | Fita | Estado | Relatório / EN / PT-BR |
 |---|---|---|---|
 | JAR | 01 — The Eye in the Sky | ENTREGUE_QA_CLAUDE | [relatório](relatorios/JAR-01.md); EN e PT-BR só no computador do dono |
-| JAR | 02 — No Air | RENDERIZANDO | animatic conferido; render final em curso |
+| JAR | 02 — No Air | ENTREGUE_QA_CLAUDE | 82,2 s; EN e PT-BR; relatorio JAR-02 |
 | JAR | 03 — The Collector | RENDERIZANDO | animatic conferido, um quadro preto corrigido; render final em curso |
-| JAR | 04 — Open Every Jar | ANIMATIC_OK | animatic e mixagens EN/PT-BR prontos |
+| JAR | 04 — Open Every Jar | RENDERIZANDO | render final em andamento |
 | TRAIN | 01 — The Last Train | PENDENTE | cenários, elenco e vozes prontos; animatic em montagem |
 | TRAIN | 02 — Don't Get Off | PENDENTE | — |
 | TRAIN | 03 — The Station Under the Sea | PENDENTE | — |
@@ -18,4 +18,4 @@
 | OCEAN | 04 — The Choice | PENDENTE | — |
 | OCEAN | 05 — Let the Sky Breathe | PENDENTE | — |
 
-Último checkpoint (Claude, 29/12/2026, 20:03 BRT): 1 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
+Último checkpoint (Claude, 29/12/2026, 21:22 BRT): 2 de 14 fitas entregues, cada uma em EN e PT-BR. Vídeos por enquanto só no computador do dono. Atualize por commit pequeno e real; não modificar a autoria ou classificação das receitas validadas.
