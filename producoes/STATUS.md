@@ -28,12 +28,14 @@ Relatórios finais: [JAR-FINAL](relatorios/JAR-FINAL.md), [TRAIN-FINAL](relatori
 ## V2 — nova execução autorizada (30/12/2026)
 As linhas acima preservam o status da V1, que permanece CREATIVE_QA_BLOCKED. Ordem ativa: [REEXECUCAO-V2](REEXECUCAO-V2.md). Roteiros V2 escritos; produção e testes ainda não executados por ChatGPT. Claude atualiza as linhas separadamente após trabalho real.
 
+Filme JAR V2 na ordem: [JAR-V2-PREVIA](relatorios/JAR-V2-PREVIA.md).
+
 | Filme | Fita V2 | Roteiro/estado | Relatório e EN/PT-BR |
 |---|---|---|---|
-| JAR | 01 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
-| JAR | 02 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
-| JAR | 03 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
-| JAR | 04 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+| JAR | 01 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — CREATIVE_QA_BLOCKED (prévia pronta, espera o proprietário; render definitivo não iniciado) | [JAR-V2-01](relatorios/JAR-V2-01.md); 82,5 s; prévia EN e PT-BR no computador do proprietário |
+| JAR | 02 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — CREATIVE_QA_BLOCKED (prévia pronta, espera o proprietário; render definitivo não iniciado) | [JAR-V2-02](relatorios/JAR-V2-02.md); 87,0 s; prévia EN e PT-BR no computador do proprietário |
+| JAR | 03 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — CREATIVE_QA_BLOCKED (prévia pronta, espera o proprietário; render definitivo não iniciado) | [JAR-V2-03](relatorios/JAR-V2-03.md); 83,1 s; prévia EN e PT-BR no computador do proprietário |
+| JAR | 04 | [V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — CREATIVE_QA_BLOCKED (prévia pronta, espera o proprietário; render definitivo não iniciado) | [JAR-V2-04](relatorios/JAR-V2-04.md); 84,2 s; prévia EN e PT-BR no computador do proprietário |
 | TRAIN | 01 | [V2](02-the-impossible-train/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
 | TRAIN | 02 | [V2](02-the-impossible-train/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
 | TRAIN | 03 | [V2](02-the-impossible-train/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
