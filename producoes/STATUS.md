@@ -46,3 +46,6 @@ Filme JAR V2 na ordem: [JAR-V2-PREVIA](relatorios/JAR-V2-PREVIA.md).
 | WORLD | 03 | [V2](03-the-world-above-us/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
 | WORLD | 04 | [V2](03-the-world-above-us/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
 | WORLD | 05 | [V2](03-the-world-above-us/ROTEIRO-V2.md) — PENDENTE (execução autorizada) | Pendentes |
+
+## V3 — revisão emocional 01/01/2027
+Ordem atual: [REEXECUCAO-V3-EMOCIONAL](REEXECUCAO-V3-EMOCIONAL.md). [Revisão ChatGPT das 4 prévias](relatorios/REVISAO-EMOCIONAL-2027-01-01.md) por amostragem visual (sem escuta real). JAR V2 mantém CREATIVE_QA_BLOCKED, NÃO renderizar final; V3 roteiro definido, nova prévia e gate pendentes. TRAIN/WORLD direção V3 definida sobre roteiro V2, fichas/animatic pendentes; não declarar execução. Todos os estados anteriores são histórico. Nada novo renderizado por ChatGPT. Claude atualizar após trabalho efetivo.

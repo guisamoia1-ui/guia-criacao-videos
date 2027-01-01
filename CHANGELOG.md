@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0 — 2027-01-01
+- Direção emocional obrigatória solicitada pelo proprietário: promessa dupla, pessoa focal e Explorer como herói/aliado/testemunha ativa, vínculo concreto, risco, decisão com preço, payoff e tempo de reação; contraste de emoções em vez de tristeza/susto gratuitos. Atualização da skill, história nua causal/humana, templates, master e launcher.
+- Revisão visual amostral das quatro prévias JAR V2 e confronto com roteiro/relatórios Claude; preserva progresso técnico, bloqueio criativo e testes humanos pendentes. Não houve escuta direta, teste cego real ou render novo por ChatGPT.
+- Ordem V3: roteiro integral JAR e direção dramática por fita TRAIN/WORLD sobre V2. Manter as três histórias, pranchas, 14 fitas, 28 versões e testes; reutilizar materiais, corrigir prévia, aguardar gate real antes de render caro. Não publica nem apaga V1/V2. Pesquisa de referências públicas por descrição/metadados; sem copiar enredos ou prometer viralização.
+
 ## 0.3.0 — 2026-12-30
 - **Reformulação narrativa após a revisão das 14 fitas:** história nua causal com final definido antes de estética e takes; bíblia do filme com regra demonstrável, personagens ativos, mapa de causa/efeito, pistas/payoff e leitura do espectador; roteiros por beat com evidência visual, atuação e cue sheet. Novo template de filme e ficha de episódio reformulada, skill e pontos de entrada atualizados.
 - QA separa simulação editorial de teste cego real, exige animatic integral, escuta efetiva e validação de contato/veículos/portais; P0 ou teste crítico NOT TESTED bloqueiam aprovação. Preserva assinatura, CTA, duração, identidade e versões de legenda. Não autoriza reexecução automática das 14 fitas existentes nem promove técnica validada.

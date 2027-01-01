@@ -1,4 +1,4 @@
-# [FILME] — Bíblia narrativa 0.3.0
+# [FILME] — Bíblia narrativa 0.4.0
 Status: RASCUNHO | ROTEIRO APROVADO | ANIMATIC EM QA | BLOQUEADO | PRODUÇÃO AUTORIZADA
 Versão, data, proprietário, referência à identidade canônica e briefing:
 ## História nua — antes de cenas ou estética
@@ -6,6 +6,15 @@ Premissa em uma frase (personagem, mundo, incidente e conflito):
 Promessa do primeiro segundo / pergunta central:
 Início, incidente, necessidade, adversidade, escolhas, clímax, resultado (6–10 frases ligadas por porque/portanto/mas):
 Estado visual inicial → final e consequência emocional; como a resolução é preparada:
+## Contrato emocional (obrigatório: emotional-direction.md)
+Pessoa focal e papel do Explorer (herói, aliado ou testemunha participante):
+Promessa humana dominante (injustiça, separação, perda, superação, pertencimento, esperança, etc.):
+O que quer/ama; gesto que prova vínculo ANTES do risco; ameaça e evidência:
+Decisão e preço; virada merecida; final humano e imagem/gesto retornando:
+História humana nua em 6 frases (sem mecanismos/efeitos):
+| Fita | Relação/necessidade | Ação que prova vínculo | Escolha/custo | Recompensa e emoção | Gancho |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
 ## Regras (simples e demonstráveis)
 | Regra/objeto | Prova visual inicial | Custo/limite | Decisão que altera | Payoff visível |
 | --- | --- | --- | --- | --- |
@@ -34,3 +43,6 @@ Para cada fita isolada e para o arco inteiro: onde? o que quer? por quê? o que 
 Falas e cues na ficha de cada episódio; identidade vocal, gravação (câmera, lente quando requerida), trilhas autorizadas e sons; previs de ações críticas (grip, colisão, veículo, portal, trajetória, escala), orçamento estimado, restrições. O que exige teste real? Riscos P0/alternativas de encenação:
 ## Portão editorial
 História nua causal; regras provadas; personagens ativos; conflitantes; desfecho mostrado; tempo e continuidade; assinatura da fita 1 (fonte); CTA falado de cada fita; fichas de episódios; dúvidas explícitas. Não declarar animatic, escuta ou render testado ainda.
+
+## Gate emocional real
+Perguntas de compreensão e apego sem sinopse, respostas literais, timestamps de confusão/emoção, áudio escutado integralmente nas versões, NOT TESTED quando indisponível. Não exigir lágrimas, não inventar métrica.

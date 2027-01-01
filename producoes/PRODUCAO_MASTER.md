@@ -1,5 +1,8 @@
 # PRODUCTION MASTER — 14 FITAS / ONE-SHOT RESPONSÁVEL
 
+## Direção vigente 0.4.0 (01/01/2027)
+Leia [REEXECUCAO-V3-EMOCIONAL](REEXECUCAO-V3-EMOCIONAL.md) e [emotional-direction](../.claude/skills/vhs-story-engine/references/emotional-direction.md). O arco humano prevalece sobre tempo de demonstração de objetos; planejamento, câmera, diálogos, cue sheet e gate devem provar relação, custo, recompensa e clareza. Para JAR, reedição/animatic antes de render definitivo; TRAIN/WORLD adendos V3 sobre V2 antes de animar. Preservar a ordem específica do dono de dublagem PT-BR já registrada no relatório JAR V2. Teste cego de compreensão + envolvimento, escuta humana das versões, sem PASS por simulação/métrica.
+
 ## Brief e portões
 Objetivo: original 9:16 para TikTok/Reels/Shorts, altamente envolvente mesmo sem música. 4+5+5 vídeos narrativos de 65–90s (mínimo 60s); 28 versões finais (mesmo filme e voz inglesa em ambas; legenda EN e PT-BR). Não inventar métricas de retenção, promessas de viralização ou disponibilidade de ferramenta. Preservar o rig real e o universo do Explorer. Não refazer THE LAST GUEST ou trabalhos do usuário. Ler SKILL.md e story-development, production, visual-recipes, audio-direction antes de produzir. Esta direção específica complementa, não substitui, as receitas técnicas validadas.
 

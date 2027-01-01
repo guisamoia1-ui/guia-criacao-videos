@@ -1,12 +1,10 @@
 # Central de produção — MISTERS STUDIO
-**Ordem ativa 30/12/2026: reexecutar as mesmas três histórias em V2.** Autorização explícita do proprietário. Não iniciar novos filmes neste momento. V1 preservada e bloqueada para publicação. Skill VHS Story Engine v0.3.0. ChatGPT dirige/roteiriza/revisa; Claude executa. Não modificar THE LAST GUEST.
+**Ordem ativa 01/01/2027: revisão emocional V3 das MESMAS três histórias.** Skill VHS Story Engine v0.4.0. Não iniciar filmes novos nem alterar THE LAST GUEST. V1 e prévias V2 preservadas; JAR V2 CREATIVE_QA_BLOCKED, TRAIN/WORLD V2 pendentes no checkpoint de 31/12. ChatGPT dirige/roteiriza/revisa; Claude executa.
 ## Ordem vinculante
-1. [REEXECUCAO-V2.md](REEXECUCAO-V2.md) — autorização, gates, instruções e diagnóstico.
-2. [Protocolo master](PRODUCAO_MASTER.md) e skill atual.
-3. [THE CITY IN THE JAR — V2](01-the-city-in-the-jar/ROTEIRO-V2.md) — 4 fitas / [arte original](01-the-city-in-the-jar/referencia.webp) / [V1 histórica](01-the-city-in-the-jar/ROTEIRO.md).
-4. [THE IMPOSSIBLE TRAIN — V2](02-the-impossible-train/ROTEIRO-V2.md) — 5 fitas / [arte original](02-the-impossible-train/referencia.webp) / [V1 histórica](02-the-impossible-train/ROTEIRO.md).
-5. [THE WORLD ABOVE US — V2](03-the-world-above-us/ROTEIRO-V2.md) — 5 fitas / [arte original](03-the-world-above-us/referencia.webp) / [V1 histórica](03-the-world-above-us/ROTEIRO.md).
-6. [Status V1/V2](STATUS.md) — atualizar conforme trabalho real.
-7. [Comando Claude](PROMPT-CLAUDE.md) e [relatórios](relatorios/README.md).
-## Entrada
-Sincronizar branch fast-forward. Os roteiros V2 são a direção vinculante, arte original permanece alvo. Executar filme a filme com animatic integral, gates de narrativa, voz/som/contato, testes e final quando liberado; sem aprovação por take, sem declarar aprovação de critérios pendentes. V1 nunca apagada/sobrescrita. Não publicar vídeos nem mídia pesada no Git. Registrar status e evidências na branch, entregar links autorizados.
+1. [REEXECUCAO-V3-EMOCIONAL.md](REEXECUCAO-V3-EMOCIONAL.md) — nova direção, gates e diagnóstico.
+2. [Direção emocional 0.4.0](../.claude/skills/vhs-story-engine/references/emotional-direction.md), [master](PRODUCAO_MASTER.md) e skill.
+3. [THE CITY IN THE JAR — V3](01-the-city-in-the-jar/ROTEIRO-V3.md) — 4 fitas / [arte autoral](01-the-city-in-the-jar/referencia.webp) / [V2 técnica e histórica](01-the-city-in-the-jar/ROTEIRO-V2.md).
+4. [THE IMPOSSIBLE TRAIN — V3](02-the-impossible-train/DIRECAO-V3.md) — adendo dramático 5 fitas / [V2 técnica](02-the-impossible-train/ROTEIRO-V2.md) / [arte original](02-the-impossible-train/referencia.webp).
+5. [THE WORLD ABOVE US — V3](03-the-world-above-us/DIRECAO-V3.md) — adendo dramático 5 fitas / [V2 técnica](03-the-world-above-us/ROTEIRO-V2.md) / [arte original](03-the-world-above-us/referencia.webp).
+6. [Status](STATUS.md), [comando Claude](PROMPT-CLAUDE.md), [relatórios](relatorios/README.md); [ordem V2 histórica](REEXECUCAO-V2.md).
+Sincronizar fast-forward. V3 rege história e falas conflitantes; manter V2 para direção física existente, pranchas, assets e QA. JAR corrigir prévia leve, sem render caro até gate real; TRAIN e WORLD integrar antes de animar. Não colocar mídia pesada ou privada no repositório. Nenhum PASS inventado, nenhuma aprovação por take; preservar versões anteriores.

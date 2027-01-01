@@ -1,10 +1,12 @@
-# [Universo] — [TAPE n de N] — ficha de direção 0.3.0
+# [Universo] — [TAPE n de N] — ficha de direção 0.4.0
 Status editorial: rascunho | aprovado | bloqueado; status técnico separado: não iniciado | preview | QA | bloqueado | aprovado.
 ## Contrato da fita — ligada à bíblia do filme
 Link/versão da bíblia; título; papel no arco; o que a audiência sabe/não sabe; contexto para quem chegou agora.
 Gancho 0–3s: acontecimento concreto (visível/audível):
 Frase-assinatura literal aprovada da fita 1 (fonte; se ausente, pendente):
 Objetivo imediato e por quê; obstáculo; decisão e custo; estado emocional inicial → final:
+Emoção dominante; pessoa focal; gesto/fala/ação que prova vínculo antes da ameaça; custo; recompensa emocional; motivo visual/sonoro que retorna:
+Tempo reservado à percepção, reação e payoff (sem acelerar voz; cortar logística antes da emoção):
 Micro-história: causa → tentativa → consequência → recompensa → gancho (ou desfecho):
 CTA falado e legendado (última fita: seguir próxima história); duração alvo ≥60s salvo pedido explícito; idioma de áudio / legendas:
 Locações/rotas, pranchas autorais, luz, proporção, identidade de personagens, assets disponíveis (quando aplicável), receitas selecionadas:
@@ -54,3 +56,7 @@ Leitos de ambiente, pausas motivadas, vozes/reação de pânico/esforço quando 
 | Escuta real voz, efeitos por ação, mix, sincronismo, falas/reações, sem buzz sem causa (produção) | NOT TESTED | |
 | Revisão completa em velocidade real, versões e legendas (produção) | NOT TESTED | |
 Roteiro pode estar editorialmente aprovado com testes técnicos pendentes; vídeo não pode ser aprovado com P0 ou teste crítico NOT TESTED. Registrar correções localizadas e evidências antes/depois.
+
+## Teste emocional adicional (0.4.0)
+- Sem sinopse: qual pessoa importou, por qual gesto, o que você queria que acontecesse, por que decidiu agir, o que mudou e como termina? Registrar respostas reais e confusões; simulação interna separada.
+- Quadro/tempo de reação, preço e payoff; rosto legível e pausa adequada; descrição da escuta humana de voz/ambiente/ação, não apenas loudness. Falha ou NOT TESTED crítico = CREATIVE_QA_BLOCKED.

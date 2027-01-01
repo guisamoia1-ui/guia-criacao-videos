@@ -1,8 +1,11 @@
 # Guia de Criação de Vídeos — VHS Story Engine
 
-Versão 0.3.0. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
+Versão 0.4.0. Biblioteca de conhecimento para animações narrativas em Roblox Studio + Blender, com identidade de vlog/found footage. O PLUNGE é o laboratório, não o limite criativo.
 
 **Este repositório é um guia com uma central de produção editorial autorizada.** Não contém os modelos, os renders, os scripts originais do piloto ou uma implementação técnica já comprovada. As receitas iniciais têm evidência visual em prévias do PLUNGE; falta extrair do ambiente do Claude as implementações e testar sua portabilidade.
+
+## Direção atual
+A metodologia agora exige promessa dupla: mundo extraordinário e envolvimento humano, com vínculo, risco, escolha, consequência e payoff. Leia a [direção emocional](.claude/skills/vhs-story-engine/references/emotional-direction.md) e a [ordem ativa de revisão das três histórias](producoes/REEXECUCAO-V3-EMOCIONAL.md). Nenhum vídeo final novo foi renderizado por esta atualização editorial.
 
 ## Começar
 
